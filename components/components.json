@@ -363,19 +363,19 @@
     "styles": [
       "Thread/Label"
     ],
-    "note": "A number field: 28 high, 8 round, surface/elevated with a 0.5 border/field line. What it is, is said at its start by an identifier: an icon or at most two letters, never a word, centred in a square as wide as the field is high and flush with its start. The value starts 2 after the square, so the values in a column of fields start at the same point whatever stands before them. Identifier, value and unit are all Label: identifier and unit in ink/tertiary, value in ink/primary. An identifier icon is 12 with a 1 line. A field with no identifier starts 10 in, and every field ends 8 from its end. A field that has its name beside it in the row needs no identifier. Hover on the square: ink/secondary, and a tooltip that names the identifier. Focus: a 1 point ink/accent ring. Empty or mixed: the value in ink/tertiary. The square is part of the field: a press on it types, a drag on it changes the number. Joined fields share one box, only the first with an identifier, parted by a line 1 wide and 14 high in border/hairline.",
+    "note": "A number field: 28 high, 8 round, surface/elevated with a 0.5 border/field line. What it is, is said at its start by an identifier: an icon or at most two letters, never a word, centred in a square as wide as the field is high and flush with its start. The value starts 2 after the square, so the values in a column of fields start at the same point whatever stands before them. Identifier, value and unit are all Label: identifier and unit in ink/tertiary, value in ink/primary. An identifier icon is 12 with a 1 line. A field with no identifier starts 10 in, and every field ends 8 from its end. A field that has its name beside it in the row needs no identifier. A field's tooltip is its name: what it is, in one or two words, never an explanation (Width, Rotation, X position), shown as a Small tooltip. Hover on the square: ink/secondary. Focus: a 1 point ink/accent ring. Empty or mixed: the value in ink/tertiary. The square is part of the field: a press on it types, a drag on it changes the number. Joined fields share one box, only the first with an identifier, parted by a line 1 wide and 14 high in border/hairline.",
     "identifiers": [
       {
         "says": "X",
-        "name": "X"
+        "name": "X position"
       },
       {
         "says": "Y",
-        "name": "Y"
+        "name": "Y position"
       },
       {
         "says": "Z",
-        "name": "Z"
+        "name": "Z position"
       },
       {
         "says": "W",
@@ -407,15 +407,15 @@
       },
       {
         "icon": "corner-top-right",
-        "name": "Top right corner"
+        "name": "Top right"
       },
       {
         "icon": "corner-bottom-left",
-        "name": "Bottom left corner"
+        "name": "Bottom left"
       },
       {
         "icon": "corner-bottom-right",
-        "name": "Bottom right corner"
+        "name": "Bottom right"
       },
       {
         "icon": "side-top",
@@ -515,6 +515,43 @@
       }
     ],
     "picture": "pictures/field.png"
+  },
+  {
+    "name": "Small tooltip",
+    "group": "Fields",
+    "figma": "Thread / Tooltip, small",
+    "node": "44:614",
+    "size": [
+      48,
+      29
+    ],
+    "variants": {
+      "Side": [
+        "Below",
+        "Above"
+      ],
+      "Align": [
+        "Centre",
+        "Start"
+      ]
+    },
+    "properties": [
+      "Text"
+    ],
+    "tokens": [
+      "border/hairline",
+      "ink/on-accent",
+      "radius/bar",
+      "size/control",
+      "space/5",
+      "space/8",
+      "surface/tooltip"
+    ],
+    "styles": [
+      "Thread/Label"
+    ],
+    "note": "Says what a field is when the pointer rests on it: one or two words, never an explanation. surface/tooltip in light and dark, 6 round, 8 in at the sides and 5 above and below, words in Label, ink/on-accent, with a 0.5 border/hairline line round the body and pointer as one shape. The pointer is 10 wide and 5 high with a rounded tip, in a slot as wide as a field's identifier square, so Start puts it over the square when the tooltip starts where the field does, and Centre centres it on the tooltip. It sits 2 from the field: below it, or above when there is no room below.",
+    "picture": "pictures/small-tooltip.png"
   },
   {
     "name": "Menu field",

@@ -130,14 +130,26 @@ A 26 track, a pill on surface/sunken with a 0.5 border/control line; the value i
 
 <img src="pictures/field.png" width="608" alt="Field">
 
-A number field: 28 high, 8 round, surface/elevated with a 0.5 border/field line. What it is, is said at its start by an identifier: an icon or at most two letters, never a word, centred in a square as wide as the field is high and flush with its start. The value starts 2 after the square, so the values in a column of fields start at the same point whatever stands before them. Identifier, value and unit are all Label: identifier and unit in ink/tertiary, value in ink/primary. An identifier icon is 12 with a 1 line. A field with no identifier starts 10 in, and every field ends 8 from its end. A field that has its name beside it in the row needs no identifier. Hover on the square: ink/secondary, and a tooltip that names the identifier. Focus: a 1 point ink/accent ring. Empty or mixed: the value in ink/tertiary. The square is part of the field: a press on it types, a drag on it changes the number. Joined fields share one box, only the first with an identifier, parted by a line 1 wide and 14 high in border/hairline.
+A number field: 28 high, 8 round, surface/elevated with a 0.5 border/field line. What it is, is said at its start by an identifier: an icon or at most two letters, never a word, centred in a square as wide as the field is high and flush with its start. The value starts 2 after the square, so the values in a column of fields start at the same point whatever stands before them. Identifier, value and unit are all Label: identifier and unit in ink/tertiary, value in ink/primary. An identifier icon is 12 with a 1 line. A field with no identifier starts 10 in, and every field ends 8 from its end. A field that has its name beside it in the row needs no identifier. A field's tooltip is its name: what it is, in one or two words, never an explanation (Width, Rotation, X position), shown as a Small tooltip. Hover on the square: ink/secondary. Focus: a 1 point ink/accent ring. Empty or mixed: the value in ink/tertiary. The square is part of the field: a press on it types, a drag on it changes the number. Joined fields share one box, only the first with an identifier, parted by a line 1 wide and 14 high in border/hairline.
 
 - Identifier: Letters, Icon, None
 - State: Rest, Hover, Focus, Empty
 - Tokens: `border/field`, `border/hairline`, `ink/accent`, `ink/primary`, `ink/secondary`, `ink/tertiary`, `radius/control`, `size/control`, `size/field-divider`, `size/field-icon`, `space/2`, `space/8`, `space/10`, `surface/elevated`
 - Styles: Thread/Label
-- Identifiers: X **X**, Y **Y**, Z **Z**, Width **W**, Height **H**, Horizontal scale **SX**, Vertical scale **SY**, Hex colour **#**, Rotation `angle`, Corner radius `corner-top-left`, Top right corner `corner-top-right`, Bottom left corner `corner-bottom-left`, Bottom right corner `corner-bottom-right`, Top `side-top`, Right `side-right`, Bottom `side-bottom`, Left `side-left`, Stroke width `stroke`, Blur `layer-blur`, Spread `spread`, Dash `dash`, Gap `gap`, Start `span-start`, Duration `stopwatch`, End `span-end`, Frame rate `frame-rate`, Arc start `arc`, Sweep `sweep`, Inner radius `inner-radius`, Sides `polygon`, Points `star`, Grain size `grain`, Scale `scale`, Camera distance `camera`, Depth `depth`, Opacity `opacity`, Backs `flip-horizontal`
+- Identifiers: X position **X**, Y position **Y**, Z position **Z**, Width **W**, Height **H**, Horizontal scale **SX**, Vertical scale **SY**, Hex colour **#**, Rotation `angle`, Corner radius `corner-top-left`, Top right `corner-top-right`, Bottom left `corner-bottom-left`, Bottom right `corner-bottom-right`, Top `side-top`, Right `side-right`, Bottom `side-bottom`, Left `side-left`, Stroke width `stroke`, Blur `layer-blur`, Spread `spread`, Dash `dash`, Gap `gap`, Start `span-start`, Duration `stopwatch`, End `span-end`, Frame rate `frame-rate`, Arc start `arc`, Sweep `sweep`, Inner radius `inner-radius`, Sides `polygon`, Points `star`, Grain size `grain`, Scale `scale`, Camera distance `camera`, Depth `depth`, Opacity `opacity`, Backs `flip-horizontal`
 - [In Figma](https://www.figma.com/design/52APW41jucO8Thka27x6E8/Thread-DS?node-id=36-64)
+
+### Small tooltip
+
+<img src="pictures/small-tooltip.png" width="140" alt="Small tooltip">
+
+Says what a field is when the pointer rests on it: one or two words, never an explanation. surface/tooltip in light and dark, 6 round, 8 in at the sides and 5 above and below, words in Label, ink/on-accent, with a 0.5 border/hairline line round the body and pointer as one shape. The pointer is 10 wide and 5 high with a rounded tip, in a slot as wide as a field's identifier square, so Start puts it over the square when the tooltip starts where the field does, and Centre centres it on the tooltip. It sits 2 from the field: below it, or above when there is no room below.
+
+- Side: Below, Above
+- Align: Centre, Start
+- Tokens: `border/hairline`, `ink/on-accent`, `radius/bar`, `size/control`, `space/5`, `space/8`, `surface/tooltip`
+- Styles: Thread/Label
+- [In Figma](https://www.figma.com/design/52APW41jucO8Thka27x6E8/Thread-DS?node-id=44-614)
 
 ### Menu field
 

@@ -62,6 +62,8 @@ def main():
                 faults.append(f"{part['name']}: the identifier {identifier['name']} uses the icon {icon}, which is not here")
             if not icon and not 1 <= len(says) <= 2:
                 faults.append(f"{part['name']}: the identifier {identifier['name']} must be an icon or one or two letters")
+            if not 1 <= len(identifier["name"].split()) <= 2:
+                faults.append(f"{part['name']}: the identifier {identifier['name']} must be named in one or two words")
 
     if faults:
         sys.exit("Out of step:\n  " + "\n  ".join(faults))

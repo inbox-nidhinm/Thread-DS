@@ -122,6 +122,17 @@
   },
   {
     "group": "Fields",
+    "name": "Small tooltip",
+    "crop": [
+      424,
+      913,
+      140,
+      93
+    ],
+    "board": "field-identifiers"
+  },
+  {
+    "group": "Fields",
     "name": "Menu field",
     "crop": [
       404,
