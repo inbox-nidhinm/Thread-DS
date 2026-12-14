@@ -34,9 +34,10 @@ Text and shadow styles are `Thread/Name`. Components are `Thread / Name` in Figm
 1. Every colour has a light and a dark value. Nothing picks one by hand.
 2. Lines are half a point, never one. Focus is a one point ring in `ink/accent`.
 3. Fields and menu items are 28 high and 8 round. Buttons are pills, 32 high. List rows are 32.
-4. Interface type is SF Pro at the sizes in `type.json`. Titles are AA Bridge Slab Light on 130% leading.
-5. Icons are Hugeicons, stroke rounded, drawn on a 24 grid and shown at 16 with a 1.3 line.
-6. Nothing writes a bare value. A value that is missing becomes a token first.
+4. A field says what it is with an icon or at most two letters, never a word, in a square at its start, so every value in a column starts at the same point.
+5. Interface type is SF Pro at the sizes in `type.json`. Titles are AA Bridge Slab Light on 130% leading.
+6. Icons are Hugeicons, stroke rounded, drawn on a 24 grid and shown at 16 with a 1.3 line.
+7. Nothing writes a bare value. A value that is missing becomes a token first.
 
 ## Using it
 

@@ -319,33 +319,201 @@
     "name": "Field",
     "group": "Fields",
     "figma": "Thread / Field",
-    "node": "4:1539",
+    "node": "36:64",
     "size": [
       100,
       28
     ],
-    "variants": {},
+    "variants": {
+      "Identifier": [
+        "Letters",
+        "Icon",
+        "None"
+      ],
+      "State": [
+        "Rest",
+        "Hover",
+        "Focus",
+        "Empty"
+      ]
+    },
     "properties": [
-      "Lead",
-      "Has lead",
-      "Lead icon",
-      "Has lead icon",
+      "Letters",
+      "Icon",
       "Value",
-      "Trail",
-      "Has trail",
-      "Is menu"
+      "Unit",
+      "Has unit"
     ],
     "tokens": [
       "border/field",
+      "border/hairline",
+      "ink/accent",
       "ink/primary",
+      "ink/secondary",
       "ink/tertiary",
+      "radius/control",
+      "size/control",
+      "size/field-divider",
+      "size/field-icon",
+      "space/2",
+      "space/8",
+      "space/10",
       "surface/elevated"
     ],
     "styles": [
-      "Thread/Label",
-      "Thread/Unit"
+      "Thread/Label"
     ],
-    "note": "28 high, 8 round, surface/elevated with a 0.5 border/field line; 10 in at the start, 8 at the end, parts 6 apart. Lead letter or icon and unit in Unit, ink/tertiary; value in Label, ink/primary. Focus: a 1 point ink/accent ring. Joined fields share one box, a later part 6 in.",
+    "note": "A number field: 28 high, 8 round, surface/elevated with a 0.5 border/field line. What it is, is said at its start by an identifier: an icon or at most two letters, never a word, centred in a square as wide as the field is high and flush with its start. The value starts 2 after the square, so the values in a column of fields start at the same point whatever stands before them. Identifier, value and unit are all Label: identifier and unit in ink/tertiary, value in ink/primary. An identifier icon is 12 with a 1 line. A field with no identifier starts 10 in, and every field ends 8 from its end. A field that has its name beside it in the row needs no identifier. Hover on the square: ink/secondary, and a tooltip that names the identifier. Focus: a 1 point ink/accent ring. Empty or mixed: the value in ink/tertiary. The square is part of the field: a press on it types, a drag on it changes the number. Joined fields share one box, only the first with an identifier, parted by a line 1 wide and 14 high in border/hairline.",
+    "identifiers": [
+      {
+        "says": "X",
+        "name": "X"
+      },
+      {
+        "says": "Y",
+        "name": "Y"
+      },
+      {
+        "says": "Z",
+        "name": "Z"
+      },
+      {
+        "says": "W",
+        "name": "Width"
+      },
+      {
+        "says": "H",
+        "name": "Height"
+      },
+      {
+        "says": "SX",
+        "name": "Horizontal scale"
+      },
+      {
+        "says": "SY",
+        "name": "Vertical scale"
+      },
+      {
+        "says": "#",
+        "name": "Hex colour"
+      },
+      {
+        "icon": "angle",
+        "name": "Rotation"
+      },
+      {
+        "icon": "corner-top-left",
+        "name": "Corner radius"
+      },
+      {
+        "icon": "corner-top-right",
+        "name": "Top right corner"
+      },
+      {
+        "icon": "corner-bottom-left",
+        "name": "Bottom left corner"
+      },
+      {
+        "icon": "corner-bottom-right",
+        "name": "Bottom right corner"
+      },
+      {
+        "icon": "side-top",
+        "name": "Top"
+      },
+      {
+        "icon": "side-right",
+        "name": "Right"
+      },
+      {
+        "icon": "side-bottom",
+        "name": "Bottom"
+      },
+      {
+        "icon": "side-left",
+        "name": "Left"
+      },
+      {
+        "icon": "stroke",
+        "name": "Stroke width"
+      },
+      {
+        "icon": "layer-blur",
+        "name": "Blur"
+      },
+      {
+        "icon": "spread",
+        "name": "Spread"
+      },
+      {
+        "icon": "dash",
+        "name": "Dash"
+      },
+      {
+        "icon": "gap",
+        "name": "Gap"
+      },
+      {
+        "icon": "span-start",
+        "name": "Start"
+      },
+      {
+        "icon": "stopwatch",
+        "name": "Duration"
+      },
+      {
+        "icon": "span-end",
+        "name": "End"
+      },
+      {
+        "icon": "frame-rate",
+        "name": "Frame rate"
+      },
+      {
+        "icon": "arc",
+        "name": "Arc start"
+      },
+      {
+        "icon": "sweep",
+        "name": "Sweep"
+      },
+      {
+        "icon": "inner-radius",
+        "name": "Inner radius"
+      },
+      {
+        "icon": "polygon",
+        "name": "Sides"
+      },
+      {
+        "icon": "star",
+        "name": "Points"
+      },
+      {
+        "icon": "grain",
+        "name": "Grain size"
+      },
+      {
+        "icon": "scale",
+        "name": "Scale"
+      },
+      {
+        "icon": "camera",
+        "name": "Camera distance"
+      },
+      {
+        "icon": "depth",
+        "name": "Depth"
+      },
+      {
+        "icon": "opacity",
+        "name": "Opacity"
+      },
+      {
+        "icon": "flip-horizontal",
+        "name": "Backs"
+      }
+    ],
     "picture": "pictures/field.png"
   },
   {

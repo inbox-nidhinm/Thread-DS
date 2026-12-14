@@ -6,7 +6,8 @@
 // file, exported whole at any scale and named as the page is, in small
 // letters with hyphens: buttons.png, switches-and-sliders.png and so on.
 // Where each component sits on its board is `crop` in tools/crops.json, in
-// Figma's points.
+// Figma's points. A component drawn on another board of its page names it
+// as `board`: the Field is cut from field-identifiers.png.
 
 import Foundation
 import CoreGraphics
@@ -17,6 +18,7 @@ struct Component: Decodable {
     let group: String
     let name: String
     let crop: [Double]
+    let board: String?
 }
 
 func slug(_ text: String) -> String {
@@ -41,7 +43,7 @@ var loaded: [String: CGImage] = [:]
 var made = 0
 for component in list {
     let crop = component.crop
-    let board = slug(component.group)
+    let board = component.board ?? slug(component.group)
     if loaded[board] == nil {
         let file = boards.appendingPathComponent(board + ".png")
         guard let source = CGImageSourceCreateWithURL(file as CFURL, nil),

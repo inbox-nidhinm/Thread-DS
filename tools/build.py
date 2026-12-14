@@ -7,7 +7,7 @@ The JSON files in tokens/ and components/components.json are the source:
 change those by hand. This writes tokens/tokens.css, components/README.md
 and icons/index.json from them, and stops with a list if anything is out of
 step: a colour that is not a colour, a name used twice, a component that
-cites a token, a style or a picture that is not here.
+cites a token, a style, a picture or an identifier icon that is not here.
 """
 
 import json
@@ -56,6 +56,12 @@ def main():
                 faults.append(f"{part['name']}: uses the style {style}, which is not here")
         if "picture" in part and not (REPO / "components" / part["picture"]).exists():
             faults.append(f"{part['name']}: no picture at components/{part['picture']}")
+        for identifier in part.get("identifiers", []):
+            icon, says = identifier.get("icon"), identifier.get("says", "")
+            if icon and not list((REPO / "icons").glob(f"*/{icon}.svg")):
+                faults.append(f"{part['name']}: the identifier {identifier['name']} uses the icon {icon}, which is not here")
+            if not icon and not 1 <= len(says) <= 2:
+                faults.append(f"{part['name']}: the identifier {identifier['name']} must be an icon or one or two letters")
 
     if faults:
         sys.exit("Out of step:\n  " + "\n  ".join(faults))
@@ -119,6 +125,9 @@ def write_parts(path, parts):
             lines.append("- Tokens: " + ", ".join(f"`{t}`" for t in part["tokens"]))
         if part["styles"]:
             lines.append("- Styles: " + ", ".join(part["styles"]))
+        if part.get("identifiers"):
+            lines.append("- Identifiers: " + ", ".join(
+                f"{i['name']} " + (f"`{i['icon']}`" if i.get("icon") else f"**{i['says']}**") for i in part["identifiers"]))
         lines += [f"- [In Figma]({FIGMA_NODE.format(node=part['node'].replace(':', '-'))})", ""]
     path.write_text("\n".join(lines))
 

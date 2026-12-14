@@ -113,11 +113,12 @@
     "group": "Fields",
     "name": "Field",
     "crop": [
-      404,
-      209,
-      124,
-      52
-    ]
+      412,
+      631,
+      608,
+      36
+    ],
+    "board": "field-identifiers"
   },
   {
     "group": "Fields",
