@@ -40,7 +40,7 @@
   {
     "name": "Thread/Card",
     "colour": "effect/card-shadow",
-    "note": "A project card on the ground.",
+    "note": "A card lying on the ground.",
     "shadows": [
       {
         "x": 0,

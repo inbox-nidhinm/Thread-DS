@@ -1,392 +1,336 @@
 [
   {
     "name": "surface/ground",
-    "swift": "surfaceGround",
     "light": "#f7f7f2",
     "dark": "#292929",
-    "note": "The window and the page: Home, the canvas surround, the showing tab."
+    "note": "The window and the page: the ground everything sits on, and the tab that is showing."
   },
   {
     "name": "surface/sunken",
-    "swift": "surfaceSunken",
     "light": "#f2f2ec",
     "dark": "#212121",
-    "note": "Panels, the cards raised from them (text settings, colour, easing, stroke, font, anchor), the tab bar, the timeline, switch and segment tracks."
+    "note": "Panels and the pop-up cards raised from them, the tab bar, the timeline, switch and segment tracks."
   },
   {
     "name": "surface/raised",
-    "swift": "surfaceRaised",
     "light": "#ffffff",
     "dark": "#313130",
     "note": "Cards raised on the ground."
   },
   {
     "name": "surface/elevated",
-    "swift": "surfaceElevated",
     "light": "#ffffff",
     "dark": "#363635",
     "note": "Menus, dialogs, fields and project cards."
   },
   {
     "name": "surface/tooltip",
-    "swift": "surfaceTooltip",
     "light": "#363635",
     "dark": "#363635",
     "note": "Tooltips, dark in both modes."
   },
   {
     "name": "ink/primary",
-    "swift": "inkPrimary",
     "light": "#292929",
     "dark": "#fcfcf8",
     "note": "Titles, names and values."
   },
   {
     "name": "ink/secondary-strong",
-    "swift": "inkSecondaryStrong",
     "light": "#4e4d4b",
     "dark": "#acada8",
     "note": "Sidebar and layer rows at rest."
   },
   {
     "name": "ink/secondary",
-    "swift": "inkSecondary",
     "light": "#72726e",
     "dark": "#9e9e99",
     "note": "Labels, metadata, icons at rest, shortcuts in menus."
   },
   {
     "name": "ink/tertiary",
-    "swift": "inkTertiary",
     "light": "#acada8",
     "dark": "#818179",
     "note": "Placeholders, units, menu group labels, what cannot be used."
   },
   {
     "name": "ink/primary-inverse",
-    "swift": "inkPrimaryInverse",
     "light": "#fcfcf8",
     "dark": "#292929",
     "note": "Words on the primary button."
   },
   {
     "name": "ink/accent",
-    "swift": "inkAccent",
     "light": "#788c15",
     "dark": "#b2c248",
-    "note": "The accent as a line or a word: the playhead line, focus rings, the chosen easing."
+    "note": "The accent as a line or a word: the playhead line, focus rings, a chosen option."
   },
   {
     "name": "ink/on-accent",
-    "swift": "inkOnAccent",
     "light": "#fcfcf8",
     "dark": "#fcfcf8",
     "note": "Words on the accent, danger and tooltips."
   },
   {
     "name": "ink/danger",
-    "swift": "inkDanger",
     "light": "#bd4a30",
     "dark": "#ec7558",
     "note": "Destructive menu items and errors."
   },
   {
     "name": "fill/highlight",
-    "swift": "fillHighlight",
     "light": "#625a220f",
     "dark": "#ffffff0f",
     "note": "Hover and selection: rows, menu items, sidebar rows, the tool under the pointer."
   },
   {
     "name": "fill/highlight-strong",
-    "swift": "fillHighlightStrong",
     "light": "#56512e1f",
     "dark": "#ffffff26",
-    "note": "Chips, the current card page, key caps, the Prod tag, a current menu item."
+    "note": "Chips, tags, the current card page, key caps, a current menu item."
   },
   {
     "name": "fill/highlight-strong-inverse",
-    "swift": "fillHighlightStrongInverse",
     "light": "#ffffff26",
     "dark": "#56512e1f",
-    "note": "The divider inside the primary button (Create new)."
+    "note": "The divider inside a two-part primary button."
   },
   {
     "name": "fill/primary",
-    "swift": "fillPrimary",
     "light": "#292929",
     "dark": "#eaebe5",
     "note": "The primary button."
   },
   {
     "name": "fill/primary-hover",
-    "swift": "fillPrimaryHover",
     "light": "#3f3f3e",
     "dark": "#d6d7d0",
     "note": "The primary button under the pointer."
   },
   {
     "name": "fill/accent",
-    "swift": "fillAccent",
     "light": "#5b6f00",
     "dark": "#5b6f00",
     "note": "Olive: a switch that is on, a checkbox, the playhead pill, the accent button."
   },
   {
     "name": "fill/accent-hover",
-    "swift": "fillAccentHover",
     "light": "#6c8205",
     "dark": "#6c8205",
     "note": "The accent button or an on switch under the pointer."
   },
   {
     "name": "fill/danger",
-    "swift": "fillDanger",
     "light": "#e95d3d",
     "dark": "#bd4a30",
     "note": "The danger button."
   },
   {
     "name": "fill/danger-hover",
-    "swift": "fillDangerHover",
     "light": "#d8522f",
     "dark": "#a8412a",
     "note": "The danger button under the pointer."
   },
   {
     "name": "fill/danger-highlight",
-    "swift": "fillDangerHighlight",
     "light": "#ffe7e2",
     "dark": "#bd4a3026",
     "note": "A destructive menu item under the pointer."
   },
   {
     "name": "fill/knob",
-    "swift": "fillKnob",
     "light": "#ffffff",
     "dark": "#fcfcf8",
     "note": "Switch and slider knobs."
   },
   {
     "name": "fill/neutral",
-    "swift": "fillNeutral",
     "light": "#acada8",
     "dark": "#72726e",
     "note": "A switch that is off."
   },
   {
     "name": "fill/preview-shape",
-    "swift": "previewShape",
     "light": "#acada8",
     "dark": "#dcdcd8",
-    "note": "The stand-in shape that plays each preset on its tile in the preset picker."
+    "note": "The stand-in shape on a preview tile."
   },
   {
     "name": "border/hairline",
-    "swift": "borderHairline",
     "light": "#47432a33",
     "dark": "#ffffff26",
     "note": "Panels, menus, cards and the rules between sections. Always 0.5."
   },
   {
     "name": "border/control",
-    "swift": "borderControl",
     "light": "#d4d3ca",
     "dark": "#424242",
     "note": "Pill outlines, switch and segment tracks, the chosen side of a segment."
   },
   {
     "name": "border/field",
-    "swift": "borderField",
     "light": "#47432a1f",
     "dark": "#ffffff12",
     "note": "Input fields, fainter than the hairline."
   },
   {
     "name": "border/edge",
-    "swift": "edge",
     "light": "#0000001f",
     "dark": "#ffffff1f",
     "note": "A hairline over colour the theme does not control: a swatch, a well, a thumbnail."
   },
   {
     "name": "border/edge-hover",
-    "swift": "edgeHover",
     "light": "#00000052",
     "dark": "#ffffff52",
     "note": "border/edge under the pointer."
   },
   {
     "name": "canvas/selection",
-    "swift": "canvasAccent",
     "light": "#788c15",
     "dark": "#788c15",
     "note": "The selection on the canvas: outlines, handle edges, the marquee, the caret, path points. One olive in both modes, as it sits on artwork."
   },
   {
     "name": "canvas/guide",
-    "swift": "guide",
     "light": "#f24e6b",
     "dark": "#f24e6b",
     "note": "Smart guides and equal-spacing marks while snapping."
   },
   {
     "name": "canvas/handle",
-    "swift": "handle",
     "light": "#ffffff",
     "dark": "#ffffff",
     "note": "Handles, points and a bar’s trim handles: white on any artwork."
   },
   {
     "name": "canvas/badge",
-    "swift": "badge",
     "light": "#0000008c",
     "dark": "#0000008c",
     "note": "Behind numbers laid over artwork."
   },
   {
     "name": "canvas/checker-dark",
-    "swift": "checkerDark",
     "light": "#6b6b6b",
     "dark": "#6b6b6b",
     "note": "The checkerboard standing for transparency, its darker square (8 point squares)."
   },
   {
     "name": "canvas/checker-light",
-    "swift": "checkerLight",
     "light": "#858585",
     "dark": "#858585",
     "note": "The checkerboard’s lighter square."
   },
   {
     "name": "comment/accent",
-    "swift": "comment",
     "light": "#ee842b",
     "dark": "#ee842b",
     "note": "Comments’ brush lines on the canvas."
   },
   {
     "name": "comment/pin-border",
-    "swift": "commentPinBorder",
     "light": "#d4d3ca",
     "dark": "#4a4a4a",
     "note": "The line round a comment pin."
   },
   {
     "name": "comment/pin-dots",
-    "swift": "commentPinDots",
     "light": "#acada8",
     "dark": "#555555",
     "note": "The three dots in a comment pin."
   },
   {
     "name": "comment/ruler-dot",
-    "swift": "commentDotColor",
     "light": "#6b7f0a",
     "dark": "#8fa22c",
     "note": "A comment’s dot on the timeline ruler."
   },
   {
     "name": "timeline/bar",
-    "swift": "timelineBar",
     "light": "#56512e14",
     "dark": "#ffffff33",
     "note": "An action bar that is not selected."
   },
   {
     "name": "timeline/bar-selected",
-    "swift": "timelineBarSelected",
     "light": "#a3ae6e",
     "dark": "#6c800e",
     "note": "A selected action bar, and a selected scene’s span."
   },
   {
     "name": "timeline/row-selected",
-    "swift": "timelineRowSelected",
     "light": "#d4d8bd",
     "dark": "#353c15",
     "note": "Under the label of a row whose action is selected."
   },
   {
     "name": "timeline/row-selected-faint",
-    "swift": "timelineRowSelectedFaint",
     "light": "#e6e7d9",
     "dark": "#292c1c",
     "note": "Across the track of a row whose action is selected."
   },
   {
     "name": "timeline/scene",
-    "swift": "timelineScene",
     "light": "#acada8",
     "dark": "#5d5d58",
     "note": "A scene’s span bar and the line down its rows."
   },
   {
     "name": "timeline/scene-run",
-    "swift": "timelineSceneRun",
     "light": "#ffffff73",
     "dark": "#ffffff2e",
     "note": "Where each of a scene’s actions runs, faintly inside its bar."
   },
   {
     "name": "timeline/past-the-end",
-    "swift": "pastTheEnd",
     "light": "#47432a0d",
     "dark": "#00000038",
-    "note": "Over the ruler and tracks after the composition ends."
+    "note": "Over the ruler and tracks after the end."
   },
   {
     "name": "control/grip",
-    "swift": "grip",
     "light": "#b8b8b8",
     "dark": "#b8b8b8",
     "note": "The small bar on a slider’s knob that says it drags."
   },
   {
     "name": "control/text-on-fill",
-    "swift": "textOnFill",
     "light": "#525252",
     "dark": "#525252",
     "note": "A slider readout once the white fill reaches it."
   },
   {
     "name": "control/picker-ring",
-    "swift": "pickerRing",
     "light": "#ffffff",
     "dark": "#ffffff",
     "note": "The ring round the colour picker’s markers."
   },
   {
     "name": "effect/shadow",
-    "swift": "shadow",
     "light": "#0000001a",
     "dark": "#0000004d",
     "note": "Both shadows under every floating card, menu and the tool bar."
   },
   {
     "name": "effect/card-shadow",
-    "swift": "cardShadow",
     "light": "#0000000f",
     "dark": "#0000000f",
-    "note": "The faint shadow under a project card."
+    "note": "The faint shadow under a card lying on the ground."
   },
   {
     "name": "effect/knob-shadow",
-    "swift": "knobShadow",
     "light": "#0000001f",
     "dark": "#0000001f",
     "note": "Under a switch’s or slider’s knob."
   },
   {
     "name": "effect/picker-ring-shadow",
-    "swift": "pickerRingShadow",
     "light": "#0000004d",
     "dark": "#0000004d",
     "note": "The soft shadow round the colour picker’s marker ring."
   },
   {
     "name": "overlay/dialog-scrim",
-    "swift": "dialogScrim",
     "light": "#0000001f",
     "dark": "#00000059",
     "note": "Over the window behind a dialog."

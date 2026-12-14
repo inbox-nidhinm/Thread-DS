@@ -18,7 +18,6 @@
       "family": "SF Pro",
       "weight": "Regular",
       "size": 11,
-      "swift": "ThemeFont.label",
       "note": "Labels, values, menu rows, tool names; outline, soft and ghost buttons."
     },
     {
@@ -26,7 +25,6 @@
       "family": "SF Pro",
       "weight": "Medium",
       "size": 11,
-      "swift": "ThemeFont.labelMedium",
       "note": "What is current in a list."
     },
     {
@@ -34,7 +32,6 @@
       "family": "SF Pro",
       "weight": "Semibold",
       "size": 11,
-      "swift": "ThemeFont.labelStrong",
       "note": "Section headings, pop-up titles, filled buttons."
     },
     {
@@ -42,7 +39,6 @@
       "family": "SF Pro",
       "weight": "Regular",
       "size": 10,
-      "swift": "ThemeFont.caption",
       "note": "Readouts, secondary lines, menu group labels."
     },
     {
@@ -50,7 +46,6 @@
       "family": "SF Pro",
       "weight": "Medium",
       "size": 10,
-      "swift": "ThemeFont.unit",
       "note": "The unit letter inside a field."
     },
     {
@@ -58,47 +53,41 @@
       "family": "SF Pro",
       "weight": "Semibold",
       "size": 13,
-      "swift": "ThemeFont.title",
-      "note": "The project name, dialog titles."
+      "note": "A document’s name, dialog titles."
     },
     {
       "name": "Thread/Body",
       "family": "SF Pro",
       "weight": "Regular",
       "size": 13,
-      "swift": "ThemeFont.tileName, ThemeFont.comment",
-      "note": "A template’s name on its tile, a comment’s words."
+      "note": "Names on tiles, a comment’s words."
     },
     {
       "name": "Thread/Search",
       "family": "SF Pro",
       "weight": "Regular",
       "size": 14,
-      "swift": "ThemeFont.search",
-      "note": "What is typed in the ⌘K card."
+      "note": "What is typed in the search card."
     },
     {
       "name": "Thread/Search Result",
       "family": "SF Pro",
       "weight": "Regular",
       "size": 12,
-      "swift": "ThemeFont.searchResult",
-      "note": "A result in the ⌘K card."
+      "note": "A result in the search card."
     },
     {
       "name": "Thread/Tag",
       "family": "SF Pro",
       "weight": "Medium",
       "size": 8.5,
-      "swift": "ThemeFont.tag",
-      "note": "The Prod tag."
+      "note": "A tag."
     },
     {
       "name": "Thread/Micro",
       "family": "SF Pro",
       "weight": "Medium",
       "size": 8,
-      "swift": "ThemeFont.micro",
       "note": "Tiny numbers on tiles and markers."
     },
     {
@@ -148,40 +137,35 @@
       "family": "AA Bridge Slab",
       "weight": "Light",
       "size": 24,
-      "swift": "ThemeFont.display(24)",
-      "note": "The export panel’s name, the new tab page’s title."
+      "note": "The largest titles."
     },
     {
       "name": "Thread/Display 22",
       "family": "AA Bridge Slab",
       "weight": "Light",
       "size": 22,
-      "swift": "ThemeFont.display(22)",
-      "note": "The wordmark, Home’s page titles."
+      "note": "Page titles and the wordmark."
     },
     {
       "name": "Thread/Display 21",
       "family": "AA Bridge Slab",
       "weight": "Light",
       "size": 21,
-      "swift": "ThemeFont.display(21)",
-      "note": "Onboarding and Settings titles."
+      "note": "Titles on full pages."
     },
     {
       "name": "Thread/Display 20",
       "family": "AA Bridge Slab",
       "weight": "Light",
       "size": 20,
-      "swift": "ThemeFont.display(20)",
-      "note": "A build’s title in Version History."
+      "note": "Titles inside sheets."
     },
     {
       "name": "Thread/Display 18",
       "family": "AA Bridge Slab",
       "weight": "Light",
       "size": 18,
-      "swift": "ThemeFont.display(18)",
-      "note": "A template’s name on its gallery card."
+      "note": "Names on large cards."
     }
   ]
 }

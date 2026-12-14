@@ -5,8 +5,8 @@
 // The folder holds one PNG for each component page of the Thread DS Figma
 // file, exported whole at any scale and named as the page is, in small
 // letters with hyphens: buttons.png, switches-and-sliders.png and so on.
-// Where each component sits on its board is `crop` in
-// tools/figma-components.json, in Figma's points.
+// Where each component sits on its board is `crop` in tools/crops.json, in
+// Figma's points.
 
 import Foundation
 import CoreGraphics
@@ -16,11 +16,11 @@ import UniformTypeIdentifiers
 struct Component: Decodable {
     let group: String
     let name: String
-    let crop: [Double]?
+    let crop: [Double]
 }
 
 func slug(_ text: String) -> String {
-    text.replacingOccurrences(of: "Thread / ", with: "").lowercased().replacingOccurrences(of: " ", with: "-")
+    text.lowercased().replacingOccurrences(of: " ", with: "-")
 }
 
 /// Every board is this wide in Figma, so a picture's width gives its scale.
@@ -33,14 +33,14 @@ guard arguments.count == 2 else {
 }
 let boards = URL(fileURLWithPath: arguments[1])
 let repo = URL(fileURLWithPath: FileManager.default.currentDirectoryPath)
-let list = try JSONDecoder().decode([Component].self, from: Data(contentsOf: repo.appendingPathComponent("tools/figma-components.json")))
+let list = try JSONDecoder().decode([Component].self, from: Data(contentsOf: repo.appendingPathComponent("tools/crops.json")))
 let pictures = repo.appendingPathComponent("components/pictures")
 try FileManager.default.createDirectory(at: pictures, withIntermediateDirectories: true)
 
 var loaded: [String: CGImage] = [:]
 var made = 0
 for component in list {
-    guard let crop = component.crop else { continue }
+    let crop = component.crop
     let board = slug(component.group)
     if loaded[board] == nil {
         let file = boards.appendingPathComponent(board + ".png")

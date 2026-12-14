@@ -1,135 +1,112 @@
 [
   {
     "name": "size/control",
-    "swift": "control",
     "value": 28,
     "note": "Fields, menu items, segment tracks."
   },
   {
     "name": "size/button",
-    "swift": "button",
     "value": 32,
     "note": "Pill buttons, section headings."
   },
   {
     "name": "size/mode-button",
-    "swift": "modeButton",
     "value": 32,
     "note": "Tools in the tool bar."
   },
   {
     "name": "size/icon",
-    "swift": "icon",
     "value": 16,
     "note": "The box an icon is drawn in (1.3 line)."
   },
   {
     "name": "size/icon-row",
-    "swift": "iconRow",
     "value": 16,
     "note": "Icons in rows and menus."
   },
   {
     "name": "size/icon-small",
-    "swift": "iconSmall",
     "value": 13,
     "note": "Ticks and small chevrons."
   },
   {
     "name": "size/icon-grid",
-    "swift": "iconGrid",
     "value": 24,
     "note": "The grid icon artwork is drawn on."
   },
   {
     "name": "size/icon-button",
-    "swift": "iconButton",
     "value": 24,
     "note": "Square icon buttons in panels, 8 round."
   },
   {
     "name": "size/row-icon-button",
-    "swift": "rowIconButton",
     "value": 24,
     "note": "A row’s eye, lock, clear buttons."
   },
   {
     "name": "size/disclosure",
-    "swift": "disclosure",
     "value": 16,
-    "note": "The layers panel’s chevron."
+    "note": "A row’s fold chevron."
   },
   {
     "name": "size/panel-row",
-    "swift": "panelRow",
     "value": 28,
-    "note": "A row of controls in the inspector."
+    "note": "A row of controls in a panel."
   },
   {
     "name": "size/list-row",
-    "swift": "listRow",
     "value": 32,
-    "note": "Home sidebar, layers panel, template groups: 32, not 28."
+    "note": "A row in a list you move about in, such as a sidebar or a list of layers: 32, not 28."
   },
   {
     "name": "size/bar-row",
-    "swift": "barRow",
     "value": 40,
     "note": "The tab bar."
   },
   {
     "name": "size/checkbox",
-    "swift": "checkbox",
     "value": 14
   },
   {
     "name": "size/track",
-    "swift": "track",
     "value": 26,
     "note": "Slider tracks."
   },
   {
     "name": "size/switch-width",
-    "swift": "switchWidth",
     "value": 32
   },
   {
     "name": "size/switch-height",
-    "swift": "switchHeight",
     "value": 20
   },
   {
     "name": "size/switch-knob",
-    "swift": "switchKnob",
     "value": 16
   },
   {
     "name": "size/card-header",
-    "swift": "cardHeader",
     "value": 34,
     "note": "A pop-up’s header."
   },
   {
     "name": "size/sheet-header",
-    "swift": "sheetHeader",
     "value": 38,
-    "note": "Version History and Keyboard Shortcuts headers."
+    "note": "The header of a larger sheet."
   },
   {
     "name": "size/menu-label",
-    "swift": "menuLabel",
     "value": 26,
     "note": "A menu group label, words at its foot."
   },
   {
     "name": "size/transport-button",
-    "swift": "transportButton",
     "value": 28,
     "note": "The timeline’s play controls."
   },
   {
     "name": "size/transport-icon",
-    "swift": "transportIcon",
     "value": 16
   },
   {
@@ -144,295 +121,239 @@
   },
   {
     "name": "size/tab-bar",
-    "swift": "tabBarHeight",
     "value": 40
   },
   {
     "name": "size/tab-square",
-    "swift": "tabSquare",
     "value": 40,
-    "note": "Home tab, plus and search cells."
+    "note": "Square cells in the tab bar: home, plus, search."
   },
   {
     "name": "size/tab-close",
-    "swift": "tabClose",
     "value": 18
   },
   {
     "name": "size/tab-dot",
-    "swift": "tabDot",
     "value": 6,
-    "note": "The Production dot before a tab name."
+    "note": "The dot before a tagged tab’s name."
   },
   {
     "name": "size/home-foot",
-    "swift": "homeFoot",
     "value": 46,
-    "note": "Home’s foot strip under its line."
+    "note": "The foot strip of the home screen, under its line."
   },
   {
     "name": "size/home-title-band",
-    "swift": "homeTitleBand",
     "value": 76
   },
   {
     "name": "size/home-view-tab",
-    "swift": "homeViewTab",
     "value": 76,
-    "note": "Each half of Cards or List."
+    "note": "Each half of the home screen’s view switch."
   },
   {
     "name": "size/home-sidebar-icon",
-    "swift": "homeSidebarIcon",
     "value": 16
   },
   {
     "name": "size/home-symbol",
-    "swift": "homeSymbol",
     "value": 16
   },
   {
     "name": "size/latest-tag",
-    "swift": "latestTag",
     "value": 15,
-    "note": "The Prod tag’s height."
+    "note": "A tag’s height."
   },
   {
     "name": "size/search-field",
-    "swift": "searchField",
     "value": 46
   },
   {
     "name": "size/search-row",
-    "swift": "searchRow",
     "value": 34
   },
   {
     "name": "size/search-icon",
-    "swift": "searchIcon",
     "value": 18
   },
   {
     "name": "size/settings-row",
-    "swift": "settingsRow",
     "value": 56
   },
   {
     "name": "size/settings-tile",
-    "swift": "settingsTile",
     "value": 32
   },
   {
     "name": "size/settings-tile-icon",
-    "swift": "settingsTileIcon",
     "value": 16
   },
   {
     "name": "size/picture-well",
-    "swift": "pictureWell",
     "value": 70
   },
   {
     "name": "size/gradient-marker",
-    "swift": "gradientMarker",
     "value": 10
   },
   {
     "name": "size/gradient-marker-picked",
-    "swift": "gradientMarkerPicked",
     "value": 16
   },
   {
     "name": "size/anchor-card",
-    "swift": "anchorCard",
     "value": 132
   },
   {
     "name": "size/swatch-peek",
-    "swift": "swatchPeek",
     "value": 16
   },
   {
     "name": "size/progress-bar",
-    "swift": "progressBar",
     "value": 4
   },
   {
     "name": "size/loader",
-    "swift": "loader",
     "value": 14
   },
   {
     "name": "size/checker-cell",
-    "swift": "checkerCell",
     "value": 8
   },
   {
     "name": "size/grip-width",
-    "swift": "gripWidth",
     "value": 2
   },
   {
     "name": "size/grip-height",
-    "swift": "gripHeight",
     "value": 10
   },
   {
     "name": "size/preview-button",
-    "swift": "previewButton",
     "value": 40,
-    "note": "The export preview’s play button."
+    "note": "A preview’s play button."
   },
   {
     "name": "size/export-title",
-    "swift": "exportTitle",
     "value": 24
   },
   {
     "name": "size/comment-pin-width",
-    "swift": "commentPinWidth",
     "value": 33.75
   },
   {
     "name": "size/comment-pin-height",
-    "swift": "commentPinHeight",
     "value": 25
   },
   {
     "name": "size/comment-pin-dot",
-    "swift": "commentPinDot",
     "value": 5.5
   },
   {
     "name": "size/comment-dot",
-    "swift": "commentDot",
     "value": 7,
     "note": "A comment’s dot on the ruler."
   },
   {
     "name": "size/comment-dot-hover",
-    "swift": "commentDotHover",
     "value": 10
   },
   {
     "name": "size/comment-brush",
-    "swift": "commentBrush",
     "value": 4
   },
   {
     "name": "size/key-cap",
-    "swift": "keyCap",
     "value": 22,
     "note": "A key cap’s height and least width."
   },
   {
     "name": "width/panel",
-    "swift": "panelWidth",
     "value": 232,
-    "note": "Layers panel, inspector, pop-ups."
+    "note": "Side panels and pop-ups."
   },
   {
     "name": "width/label",
-    "swift": "labelWidth",
     "value": 58
   },
   {
     "name": "width/text-side-column",
-    "swift": "textSideColumn",
     "value": 76
   },
   {
     "name": "width/card",
-    "swift": "cardWidth",
     "value": 240
   },
   {
     "name": "width/menu-min",
-    "swift": "menuMinWidth",
     "value": 168
   },
   {
     "name": "width/search",
-    "swift": "searchWidth",
     "value": 560,
-    "note": "The ⌘K card."
+    "note": "The search card."
   },
   {
     "name": "width/dialog",
-    "swift": "dialogWidth",
     "value": 384
   },
   {
     "name": "width/home-card",
-    "swift": "homeCard",
     "value": 306,
-    "note": "A project card at least this wide."
+    "note": "A card on the home screen, at least this wide."
   },
   {
     "name": "width/home-search",
-    "swift": "homeSearch",
     "value": 168
   },
   {
     "name": "width/home-sort",
-    "swift": "homeSort",
     "value": 112
   },
   {
     "name": "width/tab-widest-name",
-    "swift": "tabWidestName",
     "value": 180
   },
   {
     "name": "width/info-card",
-    "swift": "infoCardWidth",
     "value": 340
   },
   {
     "name": "width/comment-card",
-    "swift": "commentCardWidth",
     "value": 258
   },
   {
     "name": "width/settings-column-min",
-    "swift": "settingsColumnMin",
     "value": 320
   },
   {
     "name": "width/settings-control",
-    "swift": "settingsControl",
     "value": 150
   },
   {
     "name": "width/settings-button",
-    "swift": "settingsButton",
     "value": 140
   },
   {
     "name": "width/stop-field",
-    "swift": "stopField",
     "value": 52
   },
   {
     "name": "line/hairline",
-    "swift": "hairline",
     "value": 0.5,
     "note": "Every line. Never 1."
   },
   {
     "name": "line/line",
-    "swift": "line",
     "value": 1.5,
     "note": "Outlines that must be seen: drop targets, canvas handles."
   },
   {
     "name": "line/heavy",
-    "swift": "lineHeavy",
     "value": 2
   },
   {
     "name": "line/shade",
-    "swift": "lineShade",
     "value": 3
   },
   {
@@ -442,18 +363,15 @@
   },
   {
     "name": "line/icon",
-    "swift": "iconStroke",
     "value": 1.95,
     "note": "On the 24 grid: 1.3 at 16."
   },
   {
     "name": "line/check",
-    "swift": "checkStroke",
     "value": 2.56
   },
   {
     "name": "line/loader",
-    "swift": "loaderLine",
     "value": 2
   }
 ]

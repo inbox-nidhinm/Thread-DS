@@ -4,7 +4,7 @@
   "cursors": [
     {
       "file": "cursor-arrow.svg",
-      "swift": "Cursors.arrow",
+      "name": "arrow",
       "hotSpot": [
         11.5,
         11.5
@@ -12,7 +12,7 @@
     },
     {
       "file": "cursor-shape.svg",
-      "swift": "Cursors.crosshair",
+      "name": "crosshair",
       "hotSpot": [
         16,
         16
@@ -20,7 +20,7 @@
     },
     {
       "file": "cursor-text.svg",
-      "swift": "Cursors.text",
+      "name": "text",
       "hotSpot": [
         16,
         16
@@ -28,7 +28,7 @@
     },
     {
       "file": "cursor-comment.svg",
-      "swift": "Cursors.comment",
+      "name": "comment",
       "hotSpot": [
         12,
         12
@@ -36,7 +36,7 @@
     },
     {
       "file": "cursor-hand.svg",
-      "swift": "Cursors.hand",
+      "name": "hand",
       "hotSpot": [
         16,
         16
@@ -44,7 +44,7 @@
     },
     {
       "file": "cursor-hand-grabbed.svg",
-      "swift": "Cursors.handGrabbed",
+      "name": "handGrabbed",
       "hotSpot": [
         16,
         16
@@ -52,7 +52,7 @@
     },
     {
       "file": "cursor-resize-horizontal.svg",
-      "swift": "Cursors.resizeHorizontal",
+      "name": "resizeHorizontal",
       "hotSpot": [
         16,
         16
@@ -60,7 +60,7 @@
     },
     {
       "file": "cursor-resize-vertical.svg",
-      "swift": "Cursors.resizeVertical",
+      "name": "resizeVertical",
       "hotSpot": [
         16,
         16
@@ -68,7 +68,7 @@
     },
     {
       "file": "cursor-resize-nwse.svg",
-      "swift": "Cursors.resizeNWSE",
+      "name": "resizeNWSE",
       "hotSpot": [
         16,
         16
@@ -76,7 +76,7 @@
     },
     {
       "file": "cursor-resize-nesw.svg",
-      "swift": "Cursors.resizeNESW",
+      "name": "resizeNESW",
       "hotSpot": [
         16,
         16
@@ -84,7 +84,7 @@
     },
     {
       "file": "cursor-move-all.svg",
-      "swift": "Cursors.moveAll",
+      "name": "moveAll",
       "hotSpot": [
         16,
         16
@@ -92,7 +92,7 @@
     },
     {
       "file": "cursor-rotate-top-left.svg",
-      "swift": "Cursors.rotateTopLeft",
+      "name": "rotateTopLeft",
       "hotSpot": [
         16,
         16
@@ -100,7 +100,7 @@
     },
     {
       "file": "cursor-rotate-top-right.svg",
-      "swift": "Cursors.rotateTopRight",
+      "name": "rotateTopRight",
       "hotSpot": [
         16,
         16
@@ -108,7 +108,7 @@
     },
     {
       "file": "cursor-rotate-bottom-left.svg",
-      "swift": "Cursors.rotateBottomLeft",
+      "name": "rotateBottomLeft",
       "hotSpot": [
         16,
         16
@@ -116,7 +116,7 @@
     },
     {
       "file": "cursor-rotate-bottom-right.svg",
-      "swift": "Cursors.rotateBottomRight",
+      "name": "rotateBottomRight",
       "hotSpot": [
         16,
         16
@@ -124,7 +124,7 @@
     },
     {
       "file": "cursor-pen.svg",
-      "swift": "Cursors.pen",
+      "name": "pen",
       "hotSpot": [
         11,
         10
@@ -132,7 +132,7 @@
     },
     {
       "file": "cursor-pen-add.svg",
-      "swift": "Cursors.penAdd",
+      "name": "penAdd",
       "hotSpot": [
         11,
         10
@@ -140,7 +140,7 @@
     },
     {
       "file": "cursor-pen-move.svg",
-      "swift": "Cursors.penMove",
+      "name": "penMove",
       "hotSpot": [
         11,
         10
@@ -148,7 +148,7 @@
     },
     {
       "file": "cursor-pen-connect.svg",
-      "swift": "Cursors.penConnect",
+      "name": "penConnect",
       "hotSpot": [
         11,
         10

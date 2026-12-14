@@ -1,0 +1,312 @@
+[
+  {
+    "group": "Buttons",
+    "name": "Button",
+    "crop": [
+      404,
+      209,
+      494,
+      116
+    ]
+  },
+  {
+    "group": "Buttons",
+    "name": "Icon button",
+    "crop": [
+      404,
+      366,
+      136,
+      64
+    ]
+  },
+  {
+    "group": "Buttons",
+    "name": "Round button",
+    "crop": [
+      404,
+      491,
+      56,
+      56
+    ]
+  },
+  {
+    "group": "Buttons",
+    "name": "Create new",
+    "crop": [
+      404,
+      616,
+      165,
+      56
+    ]
+  },
+  {
+    "group": "Tabs",
+    "name": "Tab",
+    "crop": [
+      404,
+      209,
+      207,
+      72
+    ]
+  },
+  {
+    "group": "Tabs",
+    "name": "View switch",
+    "crop": [
+      404,
+      334,
+      177,
+      57
+    ]
+  },
+  {
+    "group": "Tabs",
+    "name": "Card tab",
+    "crop": [
+      404,
+      459,
+      230,
+      68
+    ]
+  },
+  {
+    "group": "Tabs",
+    "name": "Tab bar tab",
+    "crop": [
+      404,
+      584,
+      274,
+      88
+    ]
+  },
+  {
+    "group": "Switches and sliders",
+    "name": "Switch",
+    "crop": [
+      404,
+      209,
+      116,
+      60
+    ]
+  },
+  {
+    "group": "Switches and sliders",
+    "name": "Checkbox",
+    "crop": [
+      404,
+      334,
+      226,
+      68
+    ]
+  },
+  {
+    "group": "Switches and sliders",
+    "name": "Slider",
+    "crop": [
+      404,
+      459,
+      232,
+      50
+    ]
+  },
+  {
+    "group": "Fields",
+    "name": "Field",
+    "crop": [
+      404,
+      209,
+      124,
+      52
+    ]
+  },
+  {
+    "group": "Fields",
+    "name": "Menu field",
+    "crop": [
+      404,
+      334,
+      332,
+      68
+    ]
+  },
+  {
+    "group": "Menus",
+    "name": "Menu item",
+    "crop": [
+      404,
+      423,
+      244,
+      238
+    ]
+  },
+  {
+    "group": "Menus",
+    "name": "Menu label",
+    "crop": [
+      404,
+      702,
+      244,
+      50
+    ]
+  },
+  {
+    "group": "Menus",
+    "name": "Menu separator",
+    "crop": [
+      404,
+      827,
+      244,
+      33
+    ]
+  },
+  {
+    "group": "Menus",
+    "name": "Key cap",
+    "crop": [
+      404,
+      952,
+      96,
+      62
+    ]
+  },
+  {
+    "group": "Menus",
+    "name": "Tooltip",
+    "crop": [
+      404,
+      1077,
+      119,
+      46
+    ]
+  },
+  {
+    "group": "Rows",
+    "name": "Sidebar row",
+    "crop": [
+      404,
+      209,
+      240,
+      152
+    ]
+  },
+  {
+    "group": "Rows",
+    "name": "Layer row",
+    "crop": [
+      404,
+      402,
+      240,
+      112
+    ]
+  },
+  {
+    "group": "Rows",
+    "name": "Section heading",
+    "crop": [
+      404,
+      555,
+      232,
+      56
+    ]
+  },
+  {
+    "group": "Cards and dialogs",
+    "name": "Project card",
+    "crop": [
+      402,
+      208,
+      398,
+      292
+    ]
+  },
+  {
+    "group": "Cards and dialogs",
+    "name": "Pop-up",
+    "crop": [
+      392,
+      536,
+      280,
+      169
+    ]
+  },
+  {
+    "group": "Cards and dialogs",
+    "name": "Dialog",
+    "crop": [
+      384,
+      724,
+      448,
+      171
+    ]
+  },
+  {
+    "group": "Cards and dialogs",
+    "name": "Comment card",
+    "crop": [
+      392,
+      909,
+      306,
+      142
+    ]
+  },
+  {
+    "group": "Cards and dialogs",
+    "name": "Comment pin",
+    "crop": [
+      404,
+      1070,
+      131.5,
+      73
+    ]
+  },
+  {
+    "group": "Cards and dialogs",
+    "name": "Prod tag",
+    "crop": [
+      404,
+      1195,
+      56,
+      39
+    ]
+  },
+  {
+    "group": "Timeline and tools",
+    "name": "Tool bar",
+    "crop": [
+      392,
+      207,
+      275,
+      89
+    ]
+  },
+  {
+    "group": "Timeline and tools",
+    "name": "Timeline bar",
+    "crop": [
+      404,
+      334,
+      384,
+      72
+    ]
+  },
+  {
+    "group": "Timeline and tools",
+    "name": "Track label",
+    "crop": [
+      404,
+      459,
+      256,
+      58
+    ]
+  },
+  {
+    "group": "Timeline and tools",
+    "name": "Playhead",
+    "crop": [
+      404,
+      584,
+      52,
+      164
+    ]
+  }
+]

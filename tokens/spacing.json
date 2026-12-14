@@ -1,227 +1,182 @@
 [
   {
     "name": "space/1",
-    "swift": "space1",
     "value": 1
   },
   {
     "name": "space/2",
-    "swift": "space2",
     "value": 2
   },
   {
     "name": "space/3",
-    "swift": "space3",
     "value": 3
   },
   {
     "name": "space/4",
-    "swift": "space4",
     "value": 4
   },
   {
     "name": "space/5",
-    "swift": "space5",
     "value": 5
   },
   {
     "name": "space/6",
-    "swift": "space6",
     "value": 6
   },
   {
     "name": "space/7",
-    "swift": "space7",
     "value": 7
   },
   {
     "name": "space/8",
-    "swift": "space8",
     "value": 8
   },
   {
     "name": "space/10",
-    "swift": "space10",
     "value": 10
   },
   {
     "name": "space/12",
-    "swift": "space12",
     "value": 12
   },
   {
     "name": "space/14",
-    "swift": "space14",
     "value": 14
   },
   {
     "name": "space/16",
-    "swift": "space16",
     "value": 16
   },
   {
     "name": "space/20",
-    "swift": "space20",
     "value": 20
   },
   {
     "name": "space/44",
-    "swift": "space44",
     "value": 44
   },
   {
     "name": "space/panel-pad",
-    "swift": "panelPad",
     "value": 12
   },
   {
     "name": "space/column-gap",
-    "swift": "columnGap",
     "value": 6
   },
   {
     "name": "space/row-gutter",
-    "swift": "rowGutter",
     "value": 30
   },
   {
     "name": "space/button-inset",
-    "swift": "buttonInset",
     "value": 8
   },
   {
     "name": "space/float-inset",
-    "swift": "floatInset",
     "value": 8
   },
   {
     "name": "space/float-gap",
-    "swift": "floatGap",
     "value": 8
   },
   {
     "name": "space/tray-pad",
-    "swift": "trayPad",
     "value": 2
   },
   {
     "name": "space/bar-pad",
-    "swift": "barPad",
     "value": 6
   },
   {
     "name": "space/bar-gap",
-    "swift": "barGap",
     "value": 4
   },
   {
     "name": "space/transport-gap",
-    "swift": "transportGap",
     "value": 0
   },
   {
     "name": "space/row-gap",
-    "swift": "rowGap",
     "value": 4
   },
   {
     "name": "space/menu-pad",
-    "swift": "menuPad",
     "value": 4
   },
   {
     "name": "space/popup-close-inset",
-    "swift": "popupCloseInset",
     "value": 6
   },
   {
     "name": "space/popup-foot",
-    "swift": "popupFoot",
     "value": 14
   },
   {
     "name": "space/popup-gap",
-    "swift": "popupGap",
     "value": 10
   },
   {
     "name": "space/dialog-pad",
-    "swift": "dialogPad",
     "value": 16
   },
   {
     "name": "space/sheet-close-inset",
-    "swift": "sheetCloseInset",
     "value": 5
   },
   {
     "name": "space/home-sidebar-inset",
-    "swift": "homeSidebarInset",
     "value": 8
   },
   {
     "name": "space/home-row-pad",
-    "swift": "homeRowPad",
     "value": 10
   },
   {
     "name": "space/home-sidebar-gap",
-    "swift": "homeSidebarGap",
     "value": 2
   },
   {
     "name": "space/home-sidebar-icon-gap",
-    "swift": "homeSidebarIconGap",
     "value": 8
   },
   {
     "name": "space/home-margin",
-    "swift": "homeMargin",
     "value": 24
   },
   {
     "name": "space/home-header-gap",
-    "swift": "homeHeaderGap",
     "value": 20
   },
   {
     "name": "space/home-card-pad",
-    "swift": "homeCardPad",
     "value": 6
   },
   {
     "name": "space/home-card-gap",
-    "swift": "homeCardGap",
     "value": 14
   },
   {
     "name": "space/home-card-foot",
-    "swift": "homeCardFoot",
     "value": 16
   },
   {
     "name": "space/layers-head-inset",
-    "swift": "layersHeadInset",
     "value": 20
   },
   {
     "name": "space/tab-pad",
-    "swift": "tabPad",
     "value": 14
   },
   {
     "name": "space/traffic-lights-inset",
-    "swift": "trafficLightsInset",
     "value": 20
   },
   {
     "name": "space/tab-bar-lead",
-    "swift": "tabBarLead",
     "value": 94
   },
   {
     "name": "space/preview-gap",
-    "swift": "previewGap",
     "value": 24
   }
 ]
