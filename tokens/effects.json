@@ -1,0 +1,66 @@
+[
+  {
+    "name": "Thread/Floating",
+    "colour": "effect/shadow",
+    "note": "Floating cards, menus, pop-ups, the tool bar.",
+    "shadows": [
+      {
+        "x": 0,
+        "y": 10,
+        "blur": 15,
+        "spread": -3
+      },
+      {
+        "x": 0,
+        "y": 4,
+        "blur": 6,
+        "spread": -4
+      }
+    ]
+  },
+  {
+    "name": "Thread/Dialog",
+    "colour": "effect/shadow",
+    "note": "Dialogs and the larger cards over a scrim.",
+    "shadows": [
+      {
+        "x": 0,
+        "y": 20,
+        "blur": 25,
+        "spread": -5
+      },
+      {
+        "x": 0,
+        "y": 8,
+        "blur": 10,
+        "spread": -6
+      }
+    ]
+  },
+  {
+    "name": "Thread/Card",
+    "colour": "effect/card-shadow",
+    "note": "A project card on the ground.",
+    "shadows": [
+      {
+        "x": 0,
+        "y": 1,
+        "blur": 2,
+        "spread": 0
+      }
+    ]
+  },
+  {
+    "name": "Thread/Knob",
+    "colour": "effect/knob-shadow",
+    "note": "Under a switch’s or slider’s knob.",
+    "shadows": [
+      {
+        "x": 0,
+        "y": 1,
+        "blur": 2,
+        "spread": 0
+      }
+    ]
+  }
+]

@@ -1,0 +1,71 @@
+[
+  {
+    "name": "radius/grip",
+    "swift": "radiusGrip",
+    "value": 1
+  },
+  {
+    "name": "radius/swatch-mark",
+    "swift": "radiusSwatchMark",
+    "value": 2
+  },
+  {
+    "name": "radius/bar",
+    "swift": "radiusBar",
+    "value": 6,
+    "note": "Timeline bars."
+  },
+  {
+    "name": "radius/key",
+    "swift": "radiusKey",
+    "value": 6,
+    "note": "A key cap’s corners."
+  },
+  {
+    "name": "radius/control",
+    "swift": "radiusControl",
+    "value": 8,
+    "note": "Fields, menu items, icon buttons."
+  },
+  {
+    "name": "radius/row",
+    "swift": "radiusRow",
+    "value": 8,
+    "note": "List rows."
+  },
+  {
+    "name": "radius/well",
+    "swift": "radiusWell",
+    "value": 8,
+    "note": "Thumbnails and wells."
+  },
+  {
+    "name": "radius/menu",
+    "swift": "radiusMenu",
+    "value": 12
+  },
+  {
+    "name": "radius/panel",
+    "swift": "radiusPanel",
+    "value": 12,
+    "note": "Pop-ups and the tool bar."
+  },
+  {
+    "name": "radius/card",
+    "swift": "radiusCard",
+    "value": 12,
+    "note": "Project cards."
+  },
+  {
+    "name": "radius/dialog",
+    "swift": "radiusDialog",
+    "value": 16,
+    "note": "Dialogs, ⌘K, shortcuts, export."
+  },
+  {
+    "name": "radius/pill",
+    "swift": "radiusPill",
+    "value": 999,
+    "note": "Buttons, switches, tracks, trays."
+  }
+]

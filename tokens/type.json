@@ -1,0 +1,187 @@
+{
+  "fonts": [
+    {
+      "name": "font/interface",
+      "family": "SF Pro",
+      "note": "Every interface word. The Mac's own, so nothing to install."
+    },
+    {
+      "name": "font/display",
+      "family": "AA Bridge Slab",
+      "file": "fonts/AABridgeSlab.ttf",
+      "note": "Titles and the wordmark, Light, on 130% leading."
+    }
+  ],
+  "styles": [
+    {
+      "name": "Thread/Label",
+      "family": "SF Pro",
+      "weight": "Regular",
+      "size": 11,
+      "swift": "ThemeFont.label",
+      "note": "Labels, values, menu rows, tool names; outline, soft and ghost buttons."
+    },
+    {
+      "name": "Thread/Label Medium",
+      "family": "SF Pro",
+      "weight": "Medium",
+      "size": 11,
+      "swift": "ThemeFont.labelMedium",
+      "note": "What is current in a list."
+    },
+    {
+      "name": "Thread/Label Strong",
+      "family": "SF Pro",
+      "weight": "Semibold",
+      "size": 11,
+      "swift": "ThemeFont.labelStrong",
+      "note": "Section headings, pop-up titles, filled buttons."
+    },
+    {
+      "name": "Thread/Caption",
+      "family": "SF Pro",
+      "weight": "Regular",
+      "size": 10,
+      "swift": "ThemeFont.caption",
+      "note": "Readouts, secondary lines, menu group labels."
+    },
+    {
+      "name": "Thread/Unit",
+      "family": "SF Pro",
+      "weight": "Medium",
+      "size": 10,
+      "swift": "ThemeFont.unit",
+      "note": "The unit letter inside a field."
+    },
+    {
+      "name": "Thread/Title",
+      "family": "SF Pro",
+      "weight": "Semibold",
+      "size": 13,
+      "swift": "ThemeFont.title",
+      "note": "The project name, dialog titles."
+    },
+    {
+      "name": "Thread/Body",
+      "family": "SF Pro",
+      "weight": "Regular",
+      "size": 13,
+      "swift": "ThemeFont.tileName, ThemeFont.comment",
+      "note": "A template’s name on its tile, a comment’s words."
+    },
+    {
+      "name": "Thread/Search",
+      "family": "SF Pro",
+      "weight": "Regular",
+      "size": 14,
+      "swift": "ThemeFont.search",
+      "note": "What is typed in the ⌘K card."
+    },
+    {
+      "name": "Thread/Search Result",
+      "family": "SF Pro",
+      "weight": "Regular",
+      "size": 12,
+      "swift": "ThemeFont.searchResult",
+      "note": "A result in the ⌘K card."
+    },
+    {
+      "name": "Thread/Tag",
+      "family": "SF Pro",
+      "weight": "Medium",
+      "size": 8.5,
+      "swift": "ThemeFont.tag",
+      "note": "The Prod tag."
+    },
+    {
+      "name": "Thread/Micro",
+      "family": "SF Pro",
+      "weight": "Medium",
+      "size": 8,
+      "swift": "ThemeFont.micro",
+      "note": "Tiny numbers on tiles and markers."
+    },
+    {
+      "name": "Thread/Track Layer",
+      "family": "SF Pro",
+      "weight": "Medium",
+      "size": 12,
+      "note": "Timeline: a row’s layer name."
+    },
+    {
+      "name": "Thread/Track Action",
+      "family": "SF Pro",
+      "weight": "Regular",
+      "size": 12,
+      "note": "Timeline: a row’s action name; a scene’s length in tabular digits."
+    },
+    {
+      "name": "Thread/Track Scene",
+      "family": "SF Pro",
+      "weight": "Semibold",
+      "size": 12,
+      "note": "Timeline: a scene’s name."
+    },
+    {
+      "name": "Thread/Ruler",
+      "family": "SF Pro",
+      "weight": "Regular",
+      "size": 10,
+      "note": "Timeline ruler numbers, tabular digits."
+    },
+    {
+      "name": "Thread/Playhead",
+      "family": "SF Pro",
+      "weight": "Semibold",
+      "size": 11,
+      "note": "The playhead pill’s frame number, tabular digits."
+    },
+    {
+      "name": "Thread/Canvas Badge",
+      "family": "SF Pro",
+      "weight": "Semibold",
+      "size": 10,
+      "note": "Numbers over artwork on the canvas, tabular digits."
+    },
+    {
+      "name": "Thread/Display 24",
+      "family": "AA Bridge Slab",
+      "weight": "Light",
+      "size": 24,
+      "swift": "ThemeFont.display(24)",
+      "note": "The export panel’s name, the new tab page’s title."
+    },
+    {
+      "name": "Thread/Display 22",
+      "family": "AA Bridge Slab",
+      "weight": "Light",
+      "size": 22,
+      "swift": "ThemeFont.display(22)",
+      "note": "The wordmark, Home’s page titles."
+    },
+    {
+      "name": "Thread/Display 21",
+      "family": "AA Bridge Slab",
+      "weight": "Light",
+      "size": 21,
+      "swift": "ThemeFont.display(21)",
+      "note": "Onboarding and Settings titles."
+    },
+    {
+      "name": "Thread/Display 20",
+      "family": "AA Bridge Slab",
+      "weight": "Light",
+      "size": 20,
+      "swift": "ThemeFont.display(20)",
+      "note": "A build’s title in Version History."
+    },
+    {
+      "name": "Thread/Display 18",
+      "family": "AA Bridge Slab",
+      "weight": "Light",
+      "size": 18,
+      "swift": "ThemeFont.display(18)",
+      "note": "A template’s name on its gallery card."
+    }
+  ]
+}

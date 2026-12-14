@@ -1,0 +1,1499 @@
+{
+  "file": "52APW41jucO8Thka27x6E8",
+  "colours": [
+    {
+      "name": "surface/ground",
+      "swift": "surfaceGround",
+      "light": "#f7f7f2",
+      "dark": "#292929",
+      "note": "The window and the page: Home, the canvas surround, the showing tab."
+    },
+    {
+      "name": "surface/sunken",
+      "swift": "surfaceSunken",
+      "light": "#f2f2ec",
+      "dark": "#212121",
+      "note": "Panels, the cards raised from them (text settings, colour, easing, stroke, font, anchor), the tab bar, the timeline, switch and segment tracks."
+    },
+    {
+      "name": "surface/raised",
+      "swift": "surfaceRaised",
+      "light": "#ffffff",
+      "dark": "#313130",
+      "note": "Cards raised on the ground."
+    },
+    {
+      "name": "surface/elevated",
+      "swift": "surfaceElevated",
+      "light": "#ffffff",
+      "dark": "#363635",
+      "note": "Menus, dialogs, fields and project cards."
+    },
+    {
+      "name": "surface/tooltip",
+      "swift": "surfaceTooltip",
+      "light": "#363635",
+      "dark": "#363635",
+      "note": "Tooltips, dark in both modes."
+    },
+    {
+      "name": "ink/primary",
+      "swift": "inkPrimary",
+      "light": "#292929",
+      "dark": "#fcfcf8",
+      "note": "Titles, names and values."
+    },
+    {
+      "name": "ink/secondary-strong",
+      "swift": "inkSecondaryStrong",
+      "light": "#4e4d4b",
+      "dark": "#acada8",
+      "note": "Sidebar and layer rows at rest."
+    },
+    {
+      "name": "ink/secondary",
+      "swift": "inkSecondary",
+      "light": "#72726e",
+      "dark": "#9e9e99",
+      "note": "Labels, metadata, icons at rest, shortcuts in menus."
+    },
+    {
+      "name": "ink/tertiary",
+      "swift": "inkTertiary",
+      "light": "#acada8",
+      "dark": "#818179",
+      "note": "Placeholders, units, menu group labels, what cannot be used."
+    },
+    {
+      "name": "ink/primary-inverse",
+      "swift": "inkPrimaryInverse",
+      "light": "#fcfcf8",
+      "dark": "#292929",
+      "note": "Words on the primary button."
+    },
+    {
+      "name": "ink/accent",
+      "swift": "inkAccent",
+      "light": "#788c15",
+      "dark": "#b2c248",
+      "note": "The accent as a line or a word: the playhead line, focus rings, the chosen easing."
+    },
+    {
+      "name": "ink/on-accent",
+      "swift": "inkOnAccent",
+      "light": "#fcfcf8",
+      "dark": "#fcfcf8",
+      "note": "Words on the accent, danger and tooltips."
+    },
+    {
+      "name": "ink/danger",
+      "swift": "inkDanger",
+      "light": "#bd4a30",
+      "dark": "#ec7558",
+      "note": "Destructive menu items and errors."
+    },
+    {
+      "name": "fill/highlight",
+      "swift": "fillHighlight",
+      "light": "#625a220f",
+      "dark": "#ffffff0f",
+      "note": "Hover and selection: rows, menu items, sidebar rows, the tool under the pointer."
+    },
+    {
+      "name": "fill/highlight-strong",
+      "swift": "fillHighlightStrong",
+      "light": "#56512e1f",
+      "dark": "#ffffff26",
+      "note": "Chips, the current card page, key caps, the Prod tag, a current menu item."
+    },
+    {
+      "name": "fill/highlight-strong-inverse",
+      "swift": "fillHighlightStrongInverse",
+      "light": "#ffffff26",
+      "dark": "#56512e1f",
+      "note": "The divider inside the primary button (Create new)."
+    },
+    {
+      "name": "fill/primary",
+      "swift": "fillPrimary",
+      "light": "#292929",
+      "dark": "#eaebe5",
+      "note": "The primary button."
+    },
+    {
+      "name": "fill/primary-hover",
+      "swift": "fillPrimaryHover",
+      "light": "#3f3f3e",
+      "dark": "#d6d7d0",
+      "note": "The primary button under the pointer."
+    },
+    {
+      "name": "fill/accent",
+      "swift": "fillAccent",
+      "light": "#5b6f00",
+      "dark": "#5b6f00",
+      "note": "Olive: a switch that is on, a checkbox, the playhead pill, the accent button."
+    },
+    {
+      "name": "fill/accent-hover",
+      "swift": "fillAccentHover",
+      "light": "#6c8205",
+      "dark": "#6c8205",
+      "note": "The accent button or an on switch under the pointer."
+    },
+    {
+      "name": "fill/danger",
+      "swift": "fillDanger",
+      "light": "#e95d3d",
+      "dark": "#bd4a30",
+      "note": "The danger button."
+    },
+    {
+      "name": "fill/danger-hover",
+      "swift": "fillDangerHover",
+      "light": "#d8522f",
+      "dark": "#a8412a",
+      "note": "The danger button under the pointer."
+    },
+    {
+      "name": "fill/danger-highlight",
+      "swift": "fillDangerHighlight",
+      "light": "#ffe7e2",
+      "dark": "#bd4a3026",
+      "note": "A destructive menu item under the pointer."
+    },
+    {
+      "name": "fill/knob",
+      "swift": "fillKnob",
+      "light": "#ffffff",
+      "dark": "#fcfcf8",
+      "note": "Switch and slider knobs."
+    },
+    {
+      "name": "fill/neutral",
+      "swift": "fillNeutral",
+      "light": "#acada8",
+      "dark": "#72726e",
+      "note": "A switch that is off."
+    },
+    {
+      "name": "fill/preview-shape",
+      "swift": "previewShape",
+      "light": "#acada8",
+      "dark": "#dcdcd8",
+      "note": "The stand-in shape that plays each preset on its tile in the preset picker."
+    },
+    {
+      "name": "border/hairline",
+      "swift": "borderHairline",
+      "light": "#47432a33",
+      "dark": "#ffffff26",
+      "note": "Panels, menus, cards and the rules between sections. Always 0.5."
+    },
+    {
+      "name": "border/control",
+      "swift": "borderControl",
+      "light": "#d4d3ca",
+      "dark": "#424242",
+      "note": "Pill outlines, switch and segment tracks, the chosen side of a segment."
+    },
+    {
+      "name": "border/field",
+      "swift": "borderField",
+      "light": "#47432a1f",
+      "dark": "#ffffff12",
+      "note": "Input fields, fainter than the hairline."
+    },
+    {
+      "name": "border/edge",
+      "swift": "edge",
+      "light": "#0000001f",
+      "dark": "#ffffff1f",
+      "note": "A hairline over colour the theme does not control: a swatch, a well, a thumbnail."
+    },
+    {
+      "name": "border/edge-hover",
+      "swift": "edgeHover",
+      "light": "#00000052",
+      "dark": "#ffffff52",
+      "note": "border/edge under the pointer."
+    },
+    {
+      "name": "canvas/selection",
+      "swift": "canvasAccent",
+      "light": "#788c15",
+      "dark": "#788c15",
+      "note": "The selection on the canvas: outlines, handle edges, the marquee, the caret, path points. One olive in both modes, as it sits on artwork."
+    },
+    {
+      "name": "canvas/guide",
+      "swift": "guide",
+      "light": "#f24e6b",
+      "dark": "#f24e6b",
+      "note": "Smart guides and equal-spacing marks while snapping."
+    },
+    {
+      "name": "canvas/handle",
+      "swift": "handle",
+      "light": "#ffffff",
+      "dark": "#ffffff",
+      "note": "Handles, points and a bar’s trim handles: white on any artwork."
+    },
+    {
+      "name": "canvas/badge",
+      "swift": "badge",
+      "light": "#0000008c",
+      "dark": "#0000008c",
+      "note": "Behind numbers laid over artwork."
+    },
+    {
+      "name": "canvas/checker-dark",
+      "swift": "checkerDark",
+      "light": "#6b6b6b",
+      "dark": "#6b6b6b",
+      "note": "The checkerboard standing for transparency, its darker square (8 point squares)."
+    },
+    {
+      "name": "canvas/checker-light",
+      "swift": "checkerLight",
+      "light": "#858585",
+      "dark": "#858585",
+      "note": "The checkerboard’s lighter square."
+    },
+    {
+      "name": "comment/accent",
+      "swift": "comment",
+      "light": "#ee842b",
+      "dark": "#ee842b",
+      "note": "Comments’ brush lines on the canvas."
+    },
+    {
+      "name": "comment/pin-border",
+      "swift": "commentPinBorder",
+      "light": "#d4d3ca",
+      "dark": "#4a4a4a",
+      "note": "The line round a comment pin."
+    },
+    {
+      "name": "comment/pin-dots",
+      "swift": "commentPinDots",
+      "light": "#acada8",
+      "dark": "#555555",
+      "note": "The three dots in a comment pin."
+    },
+    {
+      "name": "comment/ruler-dot",
+      "swift": "commentDotColor",
+      "light": "#6b7f0a",
+      "dark": "#8fa22c",
+      "note": "A comment’s dot on the timeline ruler."
+    },
+    {
+      "name": "timeline/bar",
+      "swift": "timelineBar",
+      "light": "#56512e14",
+      "dark": "#ffffff33",
+      "note": "An action bar that is not selected."
+    },
+    {
+      "name": "timeline/bar-selected",
+      "swift": "timelineBarSelected",
+      "light": "#a3ae6e",
+      "dark": "#6c800e",
+      "note": "A selected action bar, and a selected scene’s span."
+    },
+    {
+      "name": "timeline/row-selected",
+      "swift": "timelineRowSelected",
+      "light": "#d4d8bd",
+      "dark": "#353c15",
+      "note": "Under the label of a row whose action is selected."
+    },
+    {
+      "name": "timeline/row-selected-faint",
+      "swift": "timelineRowSelectedFaint",
+      "light": "#e6e7d9",
+      "dark": "#292c1c",
+      "note": "Across the track of a row whose action is selected."
+    },
+    {
+      "name": "timeline/scene",
+      "swift": "timelineScene",
+      "light": "#acada8",
+      "dark": "#5d5d58",
+      "note": "A scene’s span bar and the line down its rows."
+    },
+    {
+      "name": "timeline/scene-run",
+      "swift": "timelineSceneRun",
+      "light": "#ffffff73",
+      "dark": "#ffffff2e",
+      "note": "Where each of a scene’s actions runs, faintly inside its bar."
+    },
+    {
+      "name": "timeline/past-the-end",
+      "swift": "pastTheEnd",
+      "light": "#47432a0d",
+      "dark": "#00000038",
+      "note": "Over the ruler and tracks after the composition ends."
+    },
+    {
+      "name": "control/grip",
+      "swift": "grip",
+      "light": "#b8b8b8",
+      "dark": "#b8b8b8",
+      "note": "The small bar on a slider’s knob that says it drags."
+    },
+    {
+      "name": "control/text-on-fill",
+      "swift": "textOnFill",
+      "light": "#525252",
+      "dark": "#525252",
+      "note": "A slider readout once the white fill reaches it."
+    },
+    {
+      "name": "control/picker-ring",
+      "swift": "pickerRing",
+      "light": "#ffffff",
+      "dark": "#ffffff",
+      "note": "The ring round the colour picker’s markers."
+    },
+    {
+      "name": "effect/shadow",
+      "swift": "shadow",
+      "light": "#0000001a",
+      "dark": "#0000004d",
+      "note": "Both shadows under every floating card, menu and the tool bar."
+    },
+    {
+      "name": "effect/card-shadow",
+      "swift": "cardShadow",
+      "light": "#0000000f",
+      "dark": "#0000000f",
+      "note": "The faint shadow under a project card."
+    },
+    {
+      "name": "effect/knob-shadow",
+      "swift": "knobShadow",
+      "light": "#0000001f",
+      "dark": "#0000001f",
+      "note": "Under a switch’s or slider’s knob."
+    },
+    {
+      "name": "effect/picker-ring-shadow",
+      "swift": "pickerRingShadow",
+      "light": "#0000004d",
+      "dark": "#0000004d",
+      "note": "The soft shadow round the colour picker’s marker ring."
+    },
+    {
+      "name": "overlay/dialog-scrim",
+      "swift": "dialogScrim",
+      "light": "#0000001f",
+      "dark": "#00000059",
+      "note": "Over the window behind a dialog."
+    }
+  ],
+  "sizes": [
+    {
+      "name": "size/control",
+      "swift": "control",
+      "value": 28,
+      "note": "Fields, menu items, segment tracks."
+    },
+    {
+      "name": "size/button",
+      "swift": "button",
+      "value": 32,
+      "note": "Pill buttons, section headings."
+    },
+    {
+      "name": "size/mode-button",
+      "swift": "modeButton",
+      "value": 32,
+      "note": "Tools in the tool bar."
+    },
+    {
+      "name": "size/icon",
+      "swift": "icon",
+      "value": 16,
+      "note": "The box an icon is drawn in (1.3 line)."
+    },
+    {
+      "name": "size/icon-row",
+      "swift": "iconRow",
+      "value": 16,
+      "note": "Icons in rows and menus."
+    },
+    {
+      "name": "size/icon-small",
+      "swift": "iconSmall",
+      "value": 13,
+      "note": "Ticks and small chevrons."
+    },
+    {
+      "name": "size/icon-grid",
+      "swift": "iconGrid",
+      "value": 24,
+      "note": "The grid icon artwork is drawn on."
+    },
+    {
+      "name": "size/icon-button",
+      "swift": "iconButton",
+      "value": 24,
+      "note": "Square icon buttons in panels, 8 round."
+    },
+    {
+      "name": "size/row-icon-button",
+      "swift": "rowIconButton",
+      "value": 24,
+      "note": "A row’s eye, lock, clear buttons."
+    },
+    {
+      "name": "size/disclosure",
+      "swift": "disclosure",
+      "value": 16,
+      "note": "The layers panel’s chevron."
+    },
+    {
+      "name": "size/panel-row",
+      "swift": "panelRow",
+      "value": 28,
+      "note": "A row of controls in the inspector."
+    },
+    {
+      "name": "size/list-row",
+      "swift": "listRow",
+      "value": 32,
+      "note": "Home sidebar, layers panel, template groups: 32, not 28."
+    },
+    {
+      "name": "size/bar-row",
+      "swift": "barRow",
+      "value": 40,
+      "note": "The tab bar."
+    },
+    {
+      "name": "size/checkbox",
+      "swift": "checkbox",
+      "value": 14,
+      "note": ""
+    },
+    {
+      "name": "size/track",
+      "swift": "track",
+      "value": 26,
+      "note": "Slider tracks."
+    },
+    {
+      "name": "size/switch-width",
+      "swift": "switchWidth",
+      "value": 32,
+      "note": ""
+    },
+    {
+      "name": "size/switch-height",
+      "swift": "switchHeight",
+      "value": 20,
+      "note": ""
+    },
+    {
+      "name": "size/switch-knob",
+      "swift": "switchKnob",
+      "value": 16,
+      "note": ""
+    },
+    {
+      "name": "size/card-header",
+      "swift": "cardHeader",
+      "value": 34,
+      "note": "A pop-up’s header."
+    },
+    {
+      "name": "size/sheet-header",
+      "swift": "sheetHeader",
+      "value": 38,
+      "note": "Version History and Keyboard Shortcuts headers."
+    },
+    {
+      "name": "size/menu-label",
+      "swift": "menuLabel",
+      "value": 26,
+      "note": "A menu group label, words at its foot."
+    },
+    {
+      "name": "size/transport-button",
+      "swift": "transportButton",
+      "value": 28,
+      "note": "The timeline’s play controls."
+    },
+    {
+      "name": "size/transport-icon",
+      "swift": "transportIcon",
+      "value": 16,
+      "note": ""
+    },
+    {
+      "name": "size/timeline-head",
+      "swift": "",
+      "value": 44,
+      "note": "The timeline’s ruler row."
+    },
+    {
+      "name": "size/timeline-row",
+      "swift": "",
+      "value": 34,
+      "note": "A timeline row."
+    },
+    {
+      "name": "size/tab-bar",
+      "swift": "tabBarHeight",
+      "value": 40,
+      "note": ""
+    },
+    {
+      "name": "size/tab-square",
+      "swift": "tabSquare",
+      "value": 40,
+      "note": "Home tab, plus and search cells."
+    },
+    {
+      "name": "size/tab-close",
+      "swift": "tabClose",
+      "value": 18,
+      "note": ""
+    },
+    {
+      "name": "size/tab-dot",
+      "swift": "tabDot",
+      "value": 6,
+      "note": "The Production dot before a tab name."
+    },
+    {
+      "name": "size/home-foot",
+      "swift": "homeFoot",
+      "value": 46,
+      "note": "Home’s foot strip under its line."
+    },
+    {
+      "name": "size/home-title-band",
+      "swift": "homeTitleBand",
+      "value": 76,
+      "note": ""
+    },
+    {
+      "name": "size/home-view-tab",
+      "swift": "homeViewTab",
+      "value": 76,
+      "note": "Each half of Cards or List."
+    },
+    {
+      "name": "size/home-sidebar-icon",
+      "swift": "homeSidebarIcon",
+      "value": 16,
+      "note": ""
+    },
+    {
+      "name": "size/home-symbol",
+      "swift": "homeSymbol",
+      "value": 16,
+      "note": ""
+    },
+    {
+      "name": "size/latest-tag",
+      "swift": "latestTag",
+      "value": 15,
+      "note": "The Prod tag’s height."
+    },
+    {
+      "name": "size/search-field",
+      "swift": "searchField",
+      "value": 46,
+      "note": ""
+    },
+    {
+      "name": "size/search-row",
+      "swift": "searchRow",
+      "value": 34,
+      "note": ""
+    },
+    {
+      "name": "size/search-icon",
+      "swift": "searchIcon",
+      "value": 18,
+      "note": ""
+    },
+    {
+      "name": "size/settings-row",
+      "swift": "settingsRow",
+      "value": 56,
+      "note": ""
+    },
+    {
+      "name": "size/settings-tile",
+      "swift": "settingsTile",
+      "value": 32,
+      "note": ""
+    },
+    {
+      "name": "size/settings-tile-icon",
+      "swift": "settingsTileIcon",
+      "value": 16,
+      "note": ""
+    },
+    {
+      "name": "size/picture-well",
+      "swift": "pictureWell",
+      "value": 70,
+      "note": ""
+    },
+    {
+      "name": "size/gradient-marker",
+      "swift": "gradientMarker",
+      "value": 10,
+      "note": ""
+    },
+    {
+      "name": "size/gradient-marker-picked",
+      "swift": "gradientMarkerPicked",
+      "value": 16,
+      "note": ""
+    },
+    {
+      "name": "size/anchor-card",
+      "swift": "anchorCard",
+      "value": 132,
+      "note": ""
+    },
+    {
+      "name": "size/swatch-peek",
+      "swift": "swatchPeek",
+      "value": 16,
+      "note": ""
+    },
+    {
+      "name": "size/progress-bar",
+      "swift": "progressBar",
+      "value": 4,
+      "note": ""
+    },
+    {
+      "name": "size/loader",
+      "swift": "loader",
+      "value": 14,
+      "note": ""
+    },
+    {
+      "name": "size/checker-cell",
+      "swift": "checkerCell",
+      "value": 8,
+      "note": ""
+    },
+    {
+      "name": "size/grip-width",
+      "swift": "gripWidth",
+      "value": 2,
+      "note": ""
+    },
+    {
+      "name": "size/grip-height",
+      "swift": "gripHeight",
+      "value": 10,
+      "note": ""
+    },
+    {
+      "name": "size/preview-button",
+      "swift": "previewButton",
+      "value": 40,
+      "note": "The export preview’s play button."
+    },
+    {
+      "name": "size/export-title",
+      "swift": "exportTitle",
+      "value": 24,
+      "note": ""
+    },
+    {
+      "name": "size/comment-pin-width",
+      "swift": "commentPinWidth",
+      "value": 33.75,
+      "note": ""
+    },
+    {
+      "name": "size/comment-pin-height",
+      "swift": "commentPinHeight",
+      "value": 25,
+      "note": ""
+    },
+    {
+      "name": "size/comment-pin-dot",
+      "swift": "commentPinDot",
+      "value": 5.5,
+      "note": ""
+    },
+    {
+      "name": "size/comment-dot",
+      "swift": "commentDot",
+      "value": 7,
+      "note": "A comment’s dot on the ruler."
+    },
+    {
+      "name": "size/comment-dot-hover",
+      "swift": "commentDotHover",
+      "value": 10,
+      "note": ""
+    },
+    {
+      "name": "size/comment-brush",
+      "swift": "commentBrush",
+      "value": 4,
+      "note": ""
+    },
+    {
+      "name": "size/key-cap",
+      "swift": "keyCap",
+      "value": 22,
+      "note": "A key cap’s height and least width."
+    },
+    {
+      "name": "width/panel",
+      "swift": "panelWidth",
+      "value": 232,
+      "note": "Layers panel, inspector, pop-ups."
+    },
+    {
+      "name": "width/label",
+      "swift": "labelWidth",
+      "value": 58,
+      "note": ""
+    },
+    {
+      "name": "width/text-side-column",
+      "swift": "textSideColumn",
+      "value": 76,
+      "note": ""
+    },
+    {
+      "name": "width/card",
+      "swift": "cardWidth",
+      "value": 240,
+      "note": ""
+    },
+    {
+      "name": "width/menu-min",
+      "swift": "menuMinWidth",
+      "value": 168,
+      "note": ""
+    },
+    {
+      "name": "width/search",
+      "swift": "searchWidth",
+      "value": 560,
+      "note": "The ⌘K card."
+    },
+    {
+      "name": "width/dialog",
+      "swift": "dialogWidth",
+      "value": 384,
+      "note": ""
+    },
+    {
+      "name": "width/home-card",
+      "swift": "homeCard",
+      "value": 306,
+      "note": "A project card at least this wide."
+    },
+    {
+      "name": "width/home-search",
+      "swift": "homeSearch",
+      "value": 168,
+      "note": ""
+    },
+    {
+      "name": "width/home-sort",
+      "swift": "homeSort",
+      "value": 112,
+      "note": ""
+    },
+    {
+      "name": "width/tab-widest-name",
+      "swift": "tabWidestName",
+      "value": 180,
+      "note": ""
+    },
+    {
+      "name": "width/info-card",
+      "swift": "infoCardWidth",
+      "value": 340,
+      "note": ""
+    },
+    {
+      "name": "width/comment-card",
+      "swift": "commentCardWidth",
+      "value": 258,
+      "note": ""
+    },
+    {
+      "name": "width/settings-column-min",
+      "swift": "settingsColumnMin",
+      "value": 320,
+      "note": ""
+    },
+    {
+      "name": "width/settings-control",
+      "swift": "settingsControl",
+      "value": 150,
+      "note": ""
+    },
+    {
+      "name": "width/settings-button",
+      "swift": "settingsButton",
+      "value": 140,
+      "note": ""
+    },
+    {
+      "name": "width/stop-field",
+      "swift": "stopField",
+      "value": 52,
+      "note": ""
+    },
+    {
+      "name": "line/hairline",
+      "swift": "hairline",
+      "value": 0.5,
+      "note": "Every line. Never 1."
+    },
+    {
+      "name": "line/line",
+      "swift": "line",
+      "value": 1.5,
+      "note": "Outlines that must be seen: drop targets, canvas handles."
+    },
+    {
+      "name": "line/heavy",
+      "swift": "lineHeavy",
+      "value": 2,
+      "note": ""
+    },
+    {
+      "name": "line/shade",
+      "swift": "lineShade",
+      "value": 3,
+      "note": ""
+    },
+    {
+      "name": "line/focus",
+      "swift": "",
+      "value": 1,
+      "note": "The focus ring: 1 point in ink/accent."
+    },
+    {
+      "name": "line/icon",
+      "swift": "iconStroke",
+      "value": 1.95,
+      "note": "On the 24 grid: 1.3 at 16."
+    },
+    {
+      "name": "line/check",
+      "swift": "checkStroke",
+      "value": 2.56,
+      "note": ""
+    },
+    {
+      "name": "line/loader",
+      "swift": "loaderLine",
+      "value": 2,
+      "note": ""
+    }
+  ],
+  "radii": [
+    {
+      "name": "radius/grip",
+      "swift": "radiusGrip",
+      "value": 1,
+      "note": ""
+    },
+    {
+      "name": "radius/swatch-mark",
+      "swift": "radiusSwatchMark",
+      "value": 2,
+      "note": ""
+    },
+    {
+      "name": "radius/bar",
+      "swift": "radiusBar",
+      "value": 6,
+      "note": "Timeline bars."
+    },
+    {
+      "name": "radius/key",
+      "swift": "radiusKey",
+      "value": 6,
+      "note": "A key cap’s corners."
+    },
+    {
+      "name": "radius/control",
+      "swift": "radiusControl",
+      "value": 8,
+      "note": "Fields, menu items, icon buttons."
+    },
+    {
+      "name": "radius/row",
+      "swift": "radiusRow",
+      "value": 8,
+      "note": "List rows."
+    },
+    {
+      "name": "radius/well",
+      "swift": "radiusWell",
+      "value": 8,
+      "note": "Thumbnails and wells."
+    },
+    {
+      "name": "radius/menu",
+      "swift": "radiusMenu",
+      "value": 12,
+      "note": ""
+    },
+    {
+      "name": "radius/panel",
+      "swift": "radiusPanel",
+      "value": 12,
+      "note": "Pop-ups and the tool bar."
+    },
+    {
+      "name": "radius/card",
+      "swift": "radiusCard",
+      "value": 12,
+      "note": "Project cards."
+    },
+    {
+      "name": "radius/dialog",
+      "swift": "radiusDialog",
+      "value": 16,
+      "note": "Dialogs, ⌘K, shortcuts, export."
+    },
+    {
+      "name": "radius/pill",
+      "swift": "radiusPill",
+      "value": 999,
+      "note": "Buttons, switches, tracks, trays."
+    }
+  ],
+  "spacing": [
+    {
+      "name": "space/1",
+      "swift": "space1",
+      "value": 1,
+      "note": ""
+    },
+    {
+      "name": "space/2",
+      "swift": "space2",
+      "value": 2,
+      "note": ""
+    },
+    {
+      "name": "space/3",
+      "swift": "space3",
+      "value": 3,
+      "note": ""
+    },
+    {
+      "name": "space/4",
+      "swift": "space4",
+      "value": 4,
+      "note": ""
+    },
+    {
+      "name": "space/5",
+      "swift": "space5",
+      "value": 5,
+      "note": ""
+    },
+    {
+      "name": "space/6",
+      "swift": "space6",
+      "value": 6,
+      "note": ""
+    },
+    {
+      "name": "space/7",
+      "swift": "space7",
+      "value": 7,
+      "note": ""
+    },
+    {
+      "name": "space/8",
+      "swift": "space8",
+      "value": 8,
+      "note": ""
+    },
+    {
+      "name": "space/10",
+      "swift": "space10",
+      "value": 10,
+      "note": ""
+    },
+    {
+      "name": "space/12",
+      "swift": "space12",
+      "value": 12,
+      "note": ""
+    },
+    {
+      "name": "space/14",
+      "swift": "space14",
+      "value": 14,
+      "note": ""
+    },
+    {
+      "name": "space/16",
+      "swift": "space16",
+      "value": 16,
+      "note": ""
+    },
+    {
+      "name": "space/20",
+      "swift": "space20",
+      "value": 20,
+      "note": ""
+    },
+    {
+      "name": "space/44",
+      "swift": "space44",
+      "value": 44,
+      "note": ""
+    },
+    {
+      "name": "space/panel-pad",
+      "swift": "panelPad",
+      "value": 12,
+      "note": ""
+    },
+    {
+      "name": "space/column-gap",
+      "swift": "columnGap",
+      "value": 6,
+      "note": ""
+    },
+    {
+      "name": "space/row-gutter",
+      "swift": "rowGutter",
+      "value": 30,
+      "note": ""
+    },
+    {
+      "name": "space/button-inset",
+      "swift": "buttonInset",
+      "value": 8,
+      "note": ""
+    },
+    {
+      "name": "space/float-inset",
+      "swift": "floatInset",
+      "value": 8,
+      "note": ""
+    },
+    {
+      "name": "space/float-gap",
+      "swift": "floatGap",
+      "value": 8,
+      "note": ""
+    },
+    {
+      "name": "space/tray-pad",
+      "swift": "trayPad",
+      "value": 2,
+      "note": ""
+    },
+    {
+      "name": "space/bar-pad",
+      "swift": "barPad",
+      "value": 6,
+      "note": ""
+    },
+    {
+      "name": "space/bar-gap",
+      "swift": "barGap",
+      "value": 4,
+      "note": ""
+    },
+    {
+      "name": "space/transport-gap",
+      "swift": "transportGap",
+      "value": 0,
+      "note": ""
+    },
+    {
+      "name": "space/row-gap",
+      "swift": "rowGap",
+      "value": 4,
+      "note": ""
+    },
+    {
+      "name": "space/menu-pad",
+      "swift": "menuPad",
+      "value": 4,
+      "note": ""
+    },
+    {
+      "name": "space/popup-close-inset",
+      "swift": "popupCloseInset",
+      "value": 6,
+      "note": ""
+    },
+    {
+      "name": "space/popup-foot",
+      "swift": "popupFoot",
+      "value": 14,
+      "note": ""
+    },
+    {
+      "name": "space/popup-gap",
+      "swift": "popupGap",
+      "value": 10,
+      "note": ""
+    },
+    {
+      "name": "space/dialog-pad",
+      "swift": "dialogPad",
+      "value": 16,
+      "note": ""
+    },
+    {
+      "name": "space/sheet-close-inset",
+      "swift": "sheetCloseInset",
+      "value": 5,
+      "note": ""
+    },
+    {
+      "name": "space/home-sidebar-inset",
+      "swift": "homeSidebarInset",
+      "value": 8,
+      "note": ""
+    },
+    {
+      "name": "space/home-row-pad",
+      "swift": "homeRowPad",
+      "value": 10,
+      "note": ""
+    },
+    {
+      "name": "space/home-sidebar-gap",
+      "swift": "homeSidebarGap",
+      "value": 2,
+      "note": ""
+    },
+    {
+      "name": "space/home-sidebar-icon-gap",
+      "swift": "homeSidebarIconGap",
+      "value": 8,
+      "note": ""
+    },
+    {
+      "name": "space/home-margin",
+      "swift": "homeMargin",
+      "value": 24,
+      "note": ""
+    },
+    {
+      "name": "space/home-header-gap",
+      "swift": "homeHeaderGap",
+      "value": 20,
+      "note": ""
+    },
+    {
+      "name": "space/home-card-pad",
+      "swift": "homeCardPad",
+      "value": 6,
+      "note": ""
+    },
+    {
+      "name": "space/home-card-gap",
+      "swift": "homeCardGap",
+      "value": 14,
+      "note": ""
+    },
+    {
+      "name": "space/home-card-foot",
+      "swift": "homeCardFoot",
+      "value": 16,
+      "note": ""
+    },
+    {
+      "name": "space/layers-head-inset",
+      "swift": "layersHeadInset",
+      "value": 20,
+      "note": ""
+    },
+    {
+      "name": "space/tab-pad",
+      "swift": "tabPad",
+      "value": 14,
+      "note": ""
+    },
+    {
+      "name": "space/traffic-lights-inset",
+      "swift": "trafficLightsInset",
+      "value": 20,
+      "note": ""
+    },
+    {
+      "name": "space/tab-bar-lead",
+      "swift": "tabBarLead",
+      "value": 94,
+      "note": ""
+    },
+    {
+      "name": "space/preview-gap",
+      "swift": "previewGap",
+      "value": 24,
+      "note": ""
+    }
+  ],
+  "type": [
+    {
+      "name": "Thread/Label",
+      "family": "SF Pro",
+      "weight": "Regular",
+      "size": 11,
+      "swift": "ThemeFont.label",
+      "note": "Labels, values, menu rows, tool names; outline, soft and ghost buttons."
+    },
+    {
+      "name": "Thread/Label Medium",
+      "family": "SF Pro",
+      "weight": "Medium",
+      "size": 11,
+      "swift": "ThemeFont.labelMedium",
+      "note": "What is current in a list."
+    },
+    {
+      "name": "Thread/Label Strong",
+      "family": "SF Pro",
+      "weight": "Semibold",
+      "size": 11,
+      "swift": "ThemeFont.labelStrong",
+      "note": "Section headings, pop-up titles, filled buttons."
+    },
+    {
+      "name": "Thread/Caption",
+      "family": "SF Pro",
+      "weight": "Regular",
+      "size": 10,
+      "swift": "ThemeFont.caption",
+      "note": "Readouts, secondary lines, menu group labels."
+    },
+    {
+      "name": "Thread/Unit",
+      "family": "SF Pro",
+      "weight": "Medium",
+      "size": 10,
+      "swift": "ThemeFont.unit",
+      "note": "The unit letter inside a field."
+    },
+    {
+      "name": "Thread/Title",
+      "family": "SF Pro",
+      "weight": "Semibold",
+      "size": 13,
+      "swift": "ThemeFont.title",
+      "note": "The project name, dialog titles."
+    },
+    {
+      "name": "Thread/Body",
+      "family": "SF Pro",
+      "weight": "Regular",
+      "size": 13,
+      "swift": "ThemeFont.tileName, ThemeFont.comment",
+      "note": "A template’s name on its tile, a comment’s words."
+    },
+    {
+      "name": "Thread/Search",
+      "family": "SF Pro",
+      "weight": "Regular",
+      "size": 14,
+      "swift": "ThemeFont.search",
+      "note": "What is typed in the ⌘K card."
+    },
+    {
+      "name": "Thread/Search Result",
+      "family": "SF Pro",
+      "weight": "Regular",
+      "size": 12,
+      "swift": "ThemeFont.searchResult",
+      "note": "A result in the ⌘K card."
+    },
+    {
+      "name": "Thread/Tag",
+      "family": "SF Pro",
+      "weight": "Medium",
+      "size": 8.5,
+      "swift": "ThemeFont.tag",
+      "note": "The Prod tag."
+    },
+    {
+      "name": "Thread/Micro",
+      "family": "SF Pro",
+      "weight": "Medium",
+      "size": 8,
+      "swift": "ThemeFont.micro",
+      "note": "Tiny numbers on tiles and markers."
+    },
+    {
+      "name": "Thread/Track Layer",
+      "family": "SF Pro",
+      "weight": "Medium",
+      "size": 12,
+      "swift": "",
+      "note": "Timeline: a row’s layer name."
+    },
+    {
+      "name": "Thread/Track Action",
+      "family": "SF Pro",
+      "weight": "Regular",
+      "size": 12,
+      "swift": "",
+      "note": "Timeline: a row’s action name; a scene’s length in tabular digits."
+    },
+    {
+      "name": "Thread/Track Scene",
+      "family": "SF Pro",
+      "weight": "Semibold",
+      "size": 12,
+      "swift": "",
+      "note": "Timeline: a scene’s name."
+    },
+    {
+      "name": "Thread/Ruler",
+      "family": "SF Pro",
+      "weight": "Regular",
+      "size": 10,
+      "swift": "",
+      "note": "Timeline ruler numbers, tabular digits."
+    },
+    {
+      "name": "Thread/Playhead",
+      "family": "SF Pro",
+      "weight": "Semibold",
+      "size": 11,
+      "swift": "",
+      "note": "The playhead pill’s frame number, tabular digits."
+    },
+    {
+      "name": "Thread/Canvas Badge",
+      "family": "SF Pro",
+      "weight": "Semibold",
+      "size": 10,
+      "swift": "",
+      "note": "Numbers over artwork on the canvas, tabular digits."
+    },
+    {
+      "name": "Thread/Display 24",
+      "family": "AA Bridge Slab",
+      "weight": "Light",
+      "size": 24,
+      "swift": "ThemeFont.display(24)",
+      "note": "The export panel’s name, the new tab page’s title."
+    },
+    {
+      "name": "Thread/Display 22",
+      "family": "AA Bridge Slab",
+      "weight": "Light",
+      "size": 22,
+      "swift": "ThemeFont.display(22)",
+      "note": "The wordmark, Home’s page titles."
+    },
+    {
+      "name": "Thread/Display 21",
+      "family": "AA Bridge Slab",
+      "weight": "Light",
+      "size": 21,
+      "swift": "ThemeFont.display(21)",
+      "note": "Onboarding and Settings titles."
+    },
+    {
+      "name": "Thread/Display 20",
+      "family": "AA Bridge Slab",
+      "weight": "Light",
+      "size": 20,
+      "swift": "ThemeFont.display(20)",
+      "note": "A build’s title in Version History."
+    },
+    {
+      "name": "Thread/Display 18",
+      "family": "AA Bridge Slab",
+      "weight": "Light",
+      "size": 18,
+      "swift": "ThemeFont.display(18)",
+      "note": "A template’s name on its gallery card."
+    }
+  ],
+  "effects": [
+    {
+      "name": "Thread/Floating",
+      "colour": "effect/shadow",
+      "note": "Floating cards, menus, pop-ups, the tool bar.",
+      "shadows": [
+        {
+          "x": 0,
+          "y": 10,
+          "blur": 15,
+          "spread": -3
+        },
+        {
+          "x": 0,
+          "y": 4,
+          "blur": 6,
+          "spread": -4
+        }
+      ]
+    },
+    {
+      "name": "Thread/Dialog",
+      "colour": "effect/shadow",
+      "note": "Dialogs and the larger cards over a scrim.",
+      "shadows": [
+        {
+          "x": 0,
+          "y": 20,
+          "blur": 25,
+          "spread": -5
+        },
+        {
+          "x": 0,
+          "y": 8,
+          "blur": 10,
+          "spread": -6
+        }
+      ]
+    },
+    {
+      "name": "Thread/Card",
+      "colour": "effect/card-shadow",
+      "note": "A project card on the ground.",
+      "shadows": [
+        {
+          "x": 0,
+          "y": 1,
+          "blur": 2,
+          "spread": 0
+        }
+      ]
+    },
+    {
+      "name": "Thread/Knob",
+      "colour": "effect/knob-shadow",
+      "note": "Under a switch’s or slider’s knob.",
+      "shadows": [
+        {
+          "x": 0,
+          "y": 1,
+          "blur": 2,
+          "spread": 0
+        }
+      ]
+    }
+  ]
+}
