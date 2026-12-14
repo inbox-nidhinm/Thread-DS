@@ -143,7 +143,7 @@ A number field: 28 high, 8 round, surface/elevated with a 0.5 border/field line.
 
 <img src="pictures/small-tooltip.png" width="140" alt="Small tooltip">
 
-Says what a field is when the pointer rests on it: one or two words, never an explanation. surface/tooltip in light and dark, 6 round, 8 in at the sides and 5 above and below, words in Label, ink/on-accent, with a 0.5 border/hairline line round the body and pointer as one shape. The pointer is 10 wide and 5 high with a rounded tip, in a slot as wide as a field's identifier square, so Start puts it over the square when the tooltip starts where the field does, and Centre centres it on the tooltip. It sits 2 from the field: below it, or above when there is no room below.
+Says what a control is, one second after the pointer comes onto it: one or two words, never an explanation, with the shortcut after them where there is one. A control with its name beside it has no tooltip. It goes at a press, a key or a scroll. surface/tooltip in light and dark, 6 round, 8 in at the sides and 5 above and below, words in Label, ink/on-accent, with a 0.5 border/hairline line round the body and pointer as one shape. The pointer is 10 wide and 5 high with a rounded tip, in a slot as wide as a field's identifier square, so Start puts it over the square when the tooltip starts where the field does, and Centre centres it on the tooltip. On a field a short name is centred on the square and a longer one starts where the field does; on anything else the tooltip is centred under the control. It sits 2 from the control: below it, or above when there is no room below.
 
 - Side: Below, Above
 - Align: Centre, Start
