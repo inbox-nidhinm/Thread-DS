@@ -1,10 +1,6 @@
 # Thread Design System
 
-The look of Twine as it ships, in light and dark, as plain files for people and agents to read.
-
-The app is the source of truth. When this repo, the Figma file and the app differ, the app wins.
-
-- Figma: [Thread DS](https://www.figma.com/design/52APW41jucO8Thka27x6E8/Thread-DS)
+The look of Twine as it ships, in light and dark, as plain files.
 - App: [Twine](https://github.com/inbox-nidhinm/Twine), where the values live in `Packages/MotionKit/Sources/Theme/Theme.swift`
 
 ## What is here
