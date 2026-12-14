@@ -6,8 +6,12 @@
 
 With a branch or commit after the folder, the files are read from there
 and not from whatever the folder holds now. Reads Twine's Theme.swift (the values the app ships) and tools/figma.json
-(the names and notes of the variables in the Thread DS Figma file), and
-writes tokens/, icons/, cursors/, fonts/, textures/ and app-icon/.
+(the names and notes of the variables in the Thread DS Figma file) and
+tools/figma-components.json (its components), and writes tokens/,
+components/, icons/, cursors/, fonts/, textures/ and app-icon/.
+
+The components' pictures come from Figma, not from the app: see
+tools/crop-pictures.swift.
 
 The app wins: every value written is the app's. Where Figma holds another
 value, or a name the app does not have, it is printed at the end so one of
@@ -32,6 +36,7 @@ def main():
     twine = pathlib.Path(sys.argv[1]).expanduser()
     ref = sys.argv[2] if len(sys.argv) == 3 else "HEAD"
     version = version_of(twine, ref)
+    checkout = twine
     if len(sys.argv) == 3:
         twine = checked_out(twine, ref)
     theme_file = twine / THEME / "Theme.swift"
@@ -141,11 +146,13 @@ def main():
     (REPO / "app-icon").mkdir(exist_ok=True)
     shutil.copy2(twine / "Artwork/AppIcon.png", REPO / "app-icon/AppIcon.png")
 
+    parts = write_components(figma, checkout, ref, notices)
+
     write(REPO / "tools/built-from.json", {"twine": version})
 
     icons = sum(len(v) for v in groups.values())
     print(f"{len(colours)} colours, {sum(len(v) for v in numbers.values())} sizes, radii and gaps, "
-          f"{len(styles)} type styles, {len(rest)} app-only, {icons} icons, "
+          f"{len(styles)} type styles, {len(rest)} app-only, {parts} components, {icons} icons, "
           f"{len(list((REPO / 'cursors').glob('*.svg')))} cursors")
     if notices:
         print("\nThe app and Figma differ:")
@@ -153,6 +160,82 @@ def main():
             print("  " + line)
     else:
         print("The app and Figma agree.")
+
+
+# Components
+
+FIGMA_NODE = "https://www.figma.com/design/{file}/Thread-DS?node-id={node}"
+
+
+def slug(name):
+    return name.replace("Thread / ", "").lower().replace(" ", "-")
+
+
+def write_components(figma, checkout, ref, notices):
+    """components/components.json and its README, from tools/figma-components.json."""
+    known = {row["name"] for group in ("colours", "sizes", "radii", "spacing") for row in figma[group]}
+    styles = {row["name"] for row in figma["type"]} | {row["name"] for row in figma["effects"]}
+    folder = REPO / "components"
+    folder.mkdir(exist_ok=True)
+    out = []
+    for row in json.loads((REPO / "tools/figma-components.json").read_text()):
+        for token in row["tokens"]:
+            if token not in known:
+                notices.append(f"{row['name']}: uses {token}, which is not a token here")
+        for style in row["styles"]:
+            if style not in styles:
+                notices.append(f"{row['name']}: uses the style {style}, which is not here")
+        swift = []
+        for name in row["swift"]:
+            file = where(checkout, ref, name)
+            if not file:
+                notices.append(f"{row['name']}: the app has nothing called {name}")
+            swift.append({"name": name, "file": file} if file else {"name": name})
+        part = {"name": row["name"].replace("Thread / ", ""), "group": row["group"], "figma": row["name"],
+                "node": row["node"], "size": row["size"], "swift": swift, "variants": row["variants"],
+                "properties": row["properties"], "tokens": row["tokens"], "styles": row["styles"], "note": row["note"]}
+        picture = folder / "pictures" / (slug(row["name"]) + ".png")
+        if row["crop"] and picture.exists():
+            part["picture"] = "pictures/" + picture.name
+        elif row["crop"]:
+            notices.append(f"{row['name']}: no picture at components/{picture.relative_to(folder)}")
+        out.append(part)
+    write(folder / "components.json", out)
+
+    lines = ["# Components", "",
+             "Every part of the interface, as it is drawn in the Thread DS Figma file and built in Twine. "
+             "`components.json` holds the same as data.", ""]
+    group = None
+    for part in out:
+        if part["group"] != group:
+            group = part["group"]
+            lines += [f"## {group}", ""]
+        lines += [f"### {part['name']}", ""]
+        if "picture" in part:
+            # Drawn at double size, shown at its own.
+            width = int.from_bytes((folder / part["picture"]).read_bytes()[16:20], "big") // 2
+            lines += [f'<img src="{part["picture"]}" width="{width}" alt="{part["name"]}">', ""]
+        lines += [part["note"], ""]
+        if part["swift"]:
+            lines.append("- In the app: " + ", ".join(f"`{s['name']}`" for s in part["swift"]))
+        for name, choices in part["variants"].items():
+            lines.append(f"- {name}: " + ", ".join(choices))
+        if part["tokens"]:
+            lines.append("- Tokens: " + ", ".join(f"`{t}`" for t in part["tokens"]))
+        if part["styles"]:
+            lines.append("- Styles: " + ", ".join(part["styles"]))
+        link = FIGMA_NODE.format(file=figma["file"], node=part["node"].replace(":", "-"))
+        lines += [f"- [In Figma]({link})", ""]
+    (folder / "README.md").write_text("\n".join(lines))
+    return len(out)
+
+
+def where(checkout, ref, name):
+    """The Swift file that declares `name` in Twine, or nothing."""
+    pattern = rf"(struct|class|enum|func|var|extension) {name}([^A-Za-z0-9_]|$)"
+    found = subprocess.run(["git", "-C", str(checkout), "grep", "-l", "-E", pattern, ref, "--", "*.swift"],
+                           capture_output=True, text=True).stdout.split()
+    return found[0].split(":", 1)[1] if found else ""
 
 
 # Reading Theme.swift

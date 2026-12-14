@@ -206,6 +206,11 @@
     "note": "The box an icon sits in, in that place: the raised surface on a hairline, this round."
   },
   {
+    "swift": "searchRowGap",
+    "value": 2,
+    "note": "Between one ⌘K row's fill and the next, as the layers panel's rows."
+  },
+  {
     "swift": "searchHeadingGap",
     "value": 8,
     "note": "Under a group's name in the ⌘K card, before its first row."

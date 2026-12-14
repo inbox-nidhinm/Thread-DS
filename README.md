@@ -19,6 +19,7 @@ The app is the source of truth. When this repo, the Figma file and the app diffe
 | `tokens/effects.json` | The four shadows |
 | `tokens/app-only.json` | Values the app has that Figma has no variable for |
 | `tokens/tokens.css` | The colours, sizes, radii and gaps as CSS variables, for web pages |
+| `components/` | Every component: a picture, its states, the tokens it uses and its Swift view. Start at its `README.md` |
 | `icons/` | The app's icons as SVGs, in the app's groups, listed in `index.json` |
 | `cursors/` | The app's pointers as SVGs, with their hot spots in `cursors.json` |
 | `fonts/` | AA Bridge Slab, the display face, with its licence |
@@ -59,6 +60,12 @@ python3 tools/build.py "/path/to/Twine" origin/main
 It takes every value from the app, and prints any token where Figma holds another value or a name the app does not have. `tools/figma.json` is the list of Figma's variables: when one is added or renamed in Figma, change it there too.
 
 `tools/built-from.json` says which Twine commit the files came from.
+
+The components' names, states and notes are in `tools/figma-components.json`, kept by hand like the variables. Their pictures are cut from the Figma boards: export each component page's board as a PNG, then
+
+```bash
+swift tools/crop-pictures.swift "/folder/of/boards"
+```
 
 ## Credits
 

@@ -1,0 +1,1141 @@
+[
+  {
+    "group": "Buttons",
+    "name": "Thread / Button",
+    "node": "4:1496",
+    "size": [
+      65,
+      32
+    ],
+    "swift": [
+      "PillButton",
+      "PillKind",
+      "PanelButton",
+      "HeadButton",
+      "PrimaryButton"
+    ],
+    "variants": {
+      "Kind": [
+        "Primary",
+        "Outline",
+        "Soft",
+        "Ghost",
+        "Accent",
+        "Danger"
+      ],
+      "State": [
+        "Default",
+        "Hover"
+      ]
+    },
+    "properties": [
+      "Label",
+      "Has icon",
+      "Icon"
+    ],
+    "tokens": [
+      "border/control",
+      "fill/accent",
+      "fill/accent-hover",
+      "fill/danger",
+      "fill/danger-hover",
+      "fill/highlight",
+      "fill/highlight-strong",
+      "fill/primary",
+      "fill/primary-hover",
+      "ink/on-accent",
+      "ink/primary",
+      "ink/primary-inverse",
+      "ink/secondary"
+    ],
+    "styles": [
+      "Thread/Label",
+      "Thread/Label Strong"
+    ],
+    "note": "Pill button (PillButton with PillKind; PanelButton, HeadButton, PrimaryButton are made from it). 32 high (Theme.button), 14 in at each end, icon 16 and words 6 apart. Primary, Accent and Danger words in Label Strong; Outline, Soft and Ghost in Label. Outline: a 0.5 border/control line. Hover: Primary fill/primary-hover, Outline fill/highlight, Soft fill/highlight-strong, Ghost words ink/primary, Accent fill/accent-hover, Danger fill/danger-hover. Panel buttons stretch to the panel’s width.",
+    "crop": [
+      404,
+      209,
+      494,
+      116
+    ]
+  },
+  {
+    "group": "Buttons",
+    "name": "Thread / Icon button",
+    "node": "4:1580",
+    "size": [
+      24,
+      24
+    ],
+    "swift": [
+      "IconButton"
+    ],
+    "variants": {
+      "State": [
+        "Default",
+        "Hover",
+        "Disabled"
+      ]
+    },
+    "properties": [],
+    "tokens": [
+      "fill/highlight",
+      "ink/primary",
+      "ink/secondary",
+      "ink/tertiary"
+    ],
+    "styles": [],
+    "note": "Icon button (IconButton): 24 square (Theme.iconButton), 8 round, its icon 16. Rest ink/secondary; hover fill/highlight and ink/primary; disabled ink/tertiary. A section’s add, a row’s eye and remove, a pop-up’s close. Swap the icon instance.",
+    "crop": [
+      404,
+      366,
+      136,
+      64
+    ]
+  },
+  {
+    "group": "Buttons",
+    "name": "Thread / Round button",
+    "node": "4:1554",
+    "size": [
+      32,
+      32
+    ],
+    "swift": [
+      "HeaderMenuButton"
+    ],
+    "variants": {},
+    "properties": [],
+    "tokens": [
+      "border/control",
+      "ink/secondary"
+    ],
+    "styles": [],
+    "note": "Home’s order button (HeaderMenuButton): a 32 circle with a 0.5 border/control line, its icon 16 in ink/secondary; under the pointer fill/highlight and ink/primary. Opens a menu whose tick names the order in force.",
+    "crop": [
+      404,
+      491,
+      56,
+      56
+    ]
+  },
+  {
+    "group": "Buttons",
+    "name": "Thread / Create new",
+    "node": "4:1556",
+    "size": [
+      141,
+      32
+    ],
+    "swift": [
+      "CreateButton"
+    ],
+    "variants": {},
+    "properties": [],
+    "tokens": [
+      "fill/highlight-strong-inverse",
+      "fill/primary",
+      "ink/primary-inverse"
+    ],
+    "styles": [
+      "Thread/Label Strong"
+    ],
+    "note": "Home’s Create new (CreateButton): one primary pill in two parts. Its words make a blank project (as ⌘N); its chevron opens Blank file and Start from template. 32 high; plus and words 6 apart, 12 in and 10 before the divider: a 1 point fill/highlight-strong-inverse line 16 tall; the chevron 8 after it and 10 from the end. Words in Label Strong, ink/primary-inverse. Each part takes fill/highlight-strong-inverse under the pointer.",
+    "crop": [
+      404,
+      616,
+      165,
+      56
+    ]
+  },
+  {
+    "group": "Tabs",
+    "name": "Thread / Tab",
+    "node": "4:1546",
+    "size": [
+      78,
+      32
+    ],
+    "swift": [
+      "SegmentRow",
+      "ViewModeButton"
+    ],
+    "variants": {
+      "State": [
+        "Selected",
+        "Default"
+      ]
+    },
+    "properties": [
+      "Label",
+      "Has label",
+      "Icon",
+      "Has icon"
+    ],
+    "tokens": [
+      "border/control",
+      "ink/primary",
+      "ink/secondary",
+      "surface/sunken"
+    ],
+    "styles": [
+      "Thread/Label"
+    ],
+    "note": "One side of a segment switch (SegmentRow, Home’s ViewModeButton, the inspector’s Animate or Design). The track is surface/sunken, a pill with a 0.5 border/control line and no padding. Every side is the same width, so nothing moves when the choice changes (Home: 76 each). Chosen: a full-height pill filled and outlined in border/control, its words and icon ink/primary. Others: ink/secondary, ink/primary under the pointer. Words in Label, icons 16. 28 high in panels, 32 in headers.",
+    "crop": [
+      404,
+      209,
+      207,
+      72
+    ]
+  },
+  {
+    "group": "Tabs",
+    "name": "Thread / View switch",
+    "node": "4:1598",
+    "size": [
+      153,
+      33
+    ],
+    "swift": [
+      "ViewModeButton"
+    ],
+    "variants": {},
+    "properties": [],
+    "tokens": [
+      "border/control",
+      "ink/primary",
+      "ink/secondary",
+      "surface/sunken"
+    ],
+    "styles": [
+      "Thread/Label"
+    ],
+    "note": "Home’s Cards or List switch: a surface/sunken pill track with a 0.5 border/control line, two equal halves 76 wide and 32 high, both with icon and name; the chosen one filled and outlined in border/control, its words ink/primary. 12 before Create new.",
+    "crop": [
+      404,
+      334,
+      177,
+      57
+    ]
+  },
+  {
+    "group": "Tabs",
+    "name": "Thread / Card tab",
+    "node": "4:1565",
+    "size": [
+      52,
+      28
+    ],
+    "swift": [
+      "CardTab"
+    ],
+    "variants": {
+      "State": [
+        "On",
+        "Off",
+        "Hover"
+      ]
+    },
+    "properties": [],
+    "tokens": [
+      "fill/highlight",
+      "fill/highlight-strong",
+      "ink/primary",
+      "ink/secondary"
+    ],
+    "styles": [
+      "Thread/Label",
+      "Thread/Label Strong"
+    ],
+    "note": "A page button inside a card (CardTab: the text settings’ Basics, Paragraph, Details). Small buttons, not a switch: 28 high, 8 in, 8 round. Current: fill/highlight-strong, Label Strong, ink/primary. Others: Label, ink/secondary; hover fill/highlight and ink/primary.",
+    "crop": [
+      404,
+      459,
+      230,
+      68
+    ]
+  },
+  {
+    "group": "Tabs",
+    "name": "Thread / Tab bar tab",
+    "node": "4:1660",
+    "size": [
+      120,
+      40
+    ],
+    "swift": [
+      "TabBar"
+    ],
+    "variants": {
+      "State": [
+        "Showing",
+        "Background"
+      ]
+    },
+    "properties": [],
+    "tokens": [
+      "border/hairline",
+      "fill/accent",
+      "ink/primary",
+      "ink/secondary",
+      "ink/tertiary",
+      "surface/ground",
+      "surface/sunken"
+    ],
+    "styles": [
+      "Thread/Label"
+    ],
+    "note": "A project’s tab in the window’s tab bar (Tabs/TabBar): the full 40 height, parted by 0.5 border/hairline lines, its name in Label up to 180 wide, 14 in, room after it for an 18 close button that shows on hover. Showing: surface/ground, ink/primary. Others: no fill on the surface/sunken bar, ink/secondary, fill/highlight under the pointer. A Production project has a 6 point dot before its name (fill/accent showing, ink/tertiary otherwise). Home, the plus and search are 40 square cells.",
+    "crop": [
+      404,
+      584,
+      274,
+      88
+    ]
+  },
+  {
+    "group": "Switches and sliders",
+    "name": "Thread / Switch",
+    "node": "4:1488",
+    "size": [
+      32,
+      20
+    ],
+    "swift": [
+      "PillToggle",
+      "ToggleRow"
+    ],
+    "variants": {
+      "On": [
+        "No",
+        "Yes"
+      ]
+    },
+    "properties": [],
+    "tokens": [
+      "fill/accent",
+      "fill/knob",
+      "fill/neutral"
+    ],
+    "styles": [
+      "Thread/Knob"
+    ],
+    "note": "Switch (PillToggle). 32 by 20, a 16 knob 2 in, Thread/Knob shadow. Off: fill/neutral. On: fill/accent (fill/accent-hover under the pointer). In a row (ToggleRow) the label is Label, ink/secondary, the row 28 high.",
+    "crop": [
+      404,
+      209,
+      116,
+      60
+    ]
+  },
+  {
+    "group": "Switches and sliders",
+    "name": "Thread / Checkbox",
+    "node": "4:1572",
+    "size": [
+      85,
+      28
+    ],
+    "swift": [
+      "CheckRow"
+    ],
+    "variants": {
+      "On": [
+        "Yes",
+        "No"
+      ]
+    },
+    "properties": [],
+    "tokens": [
+      "border/control",
+      "fill/accent",
+      "ink/on-accent",
+      "ink/secondary",
+      "surface/elevated"
+    ],
+    "styles": [
+      "Thread/Label"
+    ],
+    "note": "Checkbox row (CheckRow). A 14 box, 4 round: on, fill/accent with a tick in ink/on-accent; off, surface/elevated with a 0.5 border/control line (ink/tertiary under the pointer). Its label 8 after, Label in ink/secondary (ink/primary under the pointer). Row 28 high.",
+    "crop": [
+      404,
+      334,
+      226,
+      68
+    ]
+  },
+  {
+    "group": "Switches and sliders",
+    "name": "Thread / Slider",
+    "node": "4:1594",
+    "size": [
+      208,
+      26
+    ],
+    "swift": [
+      "SliderRow"
+    ],
+    "variants": {},
+    "properties": [],
+    "tokens": [
+      "border/control",
+      "control/grip",
+      "fill/knob",
+      "ink/secondary",
+      "surface/sunken"
+    ],
+    "styles": [
+      "Thread/Knob",
+      "Thread/Label"
+    ],
+    "note": "Slider (SliderRow): a 26 track, a pill on surface/sunken with a 0.5 border/control line; the value is a fill/knob pill 2 in, with a 2 by 10 grip (control/grip) near its end and the Thread/Knob shadow. The readout sits 10 from the end in Label, ink/secondary, and control/text-on-fill once the fill reaches it.",
+    "crop": [
+      404,
+      459,
+      232,
+      50
+    ]
+  },
+  {
+    "group": "Fields",
+    "name": "Thread / Field",
+    "node": "4:1539",
+    "size": [
+      100,
+      28
+    ],
+    "swift": [
+      "UnitField",
+      "OptionalField",
+      "fieldGround",
+      "JoinedFields"
+    ],
+    "variants": {},
+    "properties": [
+      "Lead",
+      "Has lead",
+      "Lead icon",
+      "Has lead icon",
+      "Value",
+      "Trail",
+      "Has trail",
+      "Is menu"
+    ],
+    "tokens": [
+      "border/field",
+      "ink/primary",
+      "ink/tertiary",
+      "surface/elevated"
+    ],
+    "styles": [
+      "Thread/Label",
+      "Thread/Unit"
+    ],
+    "note": "Field (UnitField, OptionalField, fieldGround()). 28 high, 8 round, surface/elevated with a 0.5 border/field line; 10 in at the start, 8 at the end, parts 6 apart. Lead letter or icon and unit in Unit, ink/tertiary; value in Label, ink/primary. Focus: a 1 point ink/accent ring. Joined fields share one box, a later part 6 in.",
+    "crop": [
+      404,
+      209,
+      124,
+      52
+    ]
+  },
+  {
+    "group": "Fields",
+    "name": "Thread / Menu field",
+    "node": "4:1587",
+    "size": [
+      140,
+      28
+    ],
+    "swift": [
+      "MenuField"
+    ],
+    "variants": {
+      "Style": [
+        "Field",
+        "Pill"
+      ]
+    },
+    "properties": [],
+    "tokens": [
+      "border/control",
+      "border/field",
+      "ink/primary",
+      "ink/secondary",
+      "surface/elevated"
+    ],
+    "styles": [
+      "Thread/Label"
+    ],
+    "note": "A field that opens a menu (MenuField). 28 high, 10 in at the start and 8 at the end; its value in Label, ink/primary (ink/secondary when quiet, ink/tertiary disabled), a chevron 16 in ink/secondary. Field style: surface/elevated, 8 round, 0.5 border/field. Pill style: no fill, a 0.5 border/control line. Hover: fill/highlight.",
+    "crop": [
+      404,
+      334,
+      332,
+      68
+    ]
+  },
+  {
+    "group": "Menus",
+    "name": "Thread / Menu",
+    "node": "4:1607",
+    "size": [
+      176,
+      149
+    ],
+    "swift": [
+      "MenuLayer"
+    ],
+    "variants": {},
+    "properties": [],
+    "tokens": [
+      "border/hairline",
+      "effect/shadow",
+      "fill/highlight",
+      "fill/highlight-strong",
+      "ink/primary",
+      "ink/secondary",
+      "ink/secondary-strong",
+      "surface/elevated"
+    ],
+    "styles": [
+      "Thread/Caption",
+      "Thread/Floating",
+      "Thread/Label"
+    ],
+    "note": "A menu (MenuLayer): surface/elevated, 12 round, 4 of padding, at least 168 wide, 0.5 border/hairline, Thread/Floating; built of Menu item, Menu label and Menu separator. The example is the tool bar’s shape menu: each shape’s icon before its name, its key on a Key cap at the right (Has key), the shape in hand lit (Current). It grows upward from the tool bar.",
+    "crop": null
+  },
+  {
+    "group": "Menus",
+    "name": "Thread / Menu item",
+    "node": "4:1435",
+    "size": [
+      204,
+      28
+    ],
+    "swift": [
+      "MenuLayer"
+    ],
+    "variants": {
+      "State": [
+        "Default",
+        "Highlighted",
+        "Danger",
+        "Danger highlighted",
+        "Disabled",
+        "Current"
+      ]
+    },
+    "properties": [
+      "Label",
+      "Shortcut",
+      "Has shortcut",
+      "Checked",
+      "Icon",
+      "Has icon",
+      "Submenu"
+    ],
+    "tokens": [
+      "border/hairline",
+      "fill/danger-highlight",
+      "fill/highlight",
+      "fill/highlight-strong",
+      "ink/danger",
+      "ink/primary",
+      "ink/secondary-strong",
+      "ink/tertiary"
+    ],
+    "styles": [
+      "Thread/Caption",
+      "Thread/Label"
+    ],
+    "note": "Menu item (Menus.swift MenuLayer row). 28 high, 8 round, 8 in at each side, parts 8 apart: an optional icon 16, the words in Label and ink/primary, then at the end the tick (ink/secondary; ticks go at the end, never at the start), and the shortcut on a Key cap (Caption, ink/primary, fill/highlight-strong; one cap holds the whole shortcut), or a submenu chevron. At least 20 between the words and what follows. Highlighted: fill/highlight. Current: fill/highlight-strong. Danger: ink/danger, highlighted on fill/danger-highlight. Disabled: ink/tertiary.",
+    "crop": [
+      404,
+      423,
+      244,
+      238
+    ]
+  },
+  {
+    "group": "Menus",
+    "name": "Thread / Menu label",
+    "node": "4:1486",
+    "size": [
+      220,
+      26
+    ],
+    "swift": [
+      "MenuLayer"
+    ],
+    "variants": {},
+    "properties": [
+      "Label"
+    ],
+    "tokens": [
+      "ink/tertiary"
+    ],
+    "styles": [
+      "Thread/Caption"
+    ],
+    "note": "A menu’s group label: 26 high, the words at its foot (2 up), 8 in, Caption in ink/tertiary.",
+    "crop": [
+      404,
+      702,
+      244,
+      50
+    ]
+  },
+  {
+    "group": "Menus",
+    "name": "Thread / Menu separator",
+    "node": "4:1484",
+    "size": [
+      220,
+      9
+    ],
+    "swift": [
+      "MenuLayer"
+    ],
+    "variants": {},
+    "properties": [],
+    "tokens": [
+      "border/hairline"
+    ],
+    "styles": [],
+    "note": "A separator: a 0.5 border/hairline line, 8 in at the sides, 4 above and below.",
+    "crop": [
+      404,
+      827,
+      244,
+      33
+    ]
+  },
+  {
+    "group": "Menus",
+    "name": "Thread / Key cap",
+    "node": "4:1669",
+    "size": [
+      22,
+      22
+    ],
+    "swift": [
+      "KeyCap"
+    ],
+    "variants": {
+      "Kind": [
+        "Key",
+        "Gesture"
+      ]
+    },
+    "properties": [],
+    "tokens": [
+      "border/hairline",
+      "fill/highlight",
+      "ink/secondary-strong",
+      "ink/tertiary",
+      "radius/key",
+      "size/key-cap"
+    ],
+    "styles": [
+      "Thread/Caption"
+    ],
+    "note": "A key (KeyCap), muted: in menus beside every item that has a shortcut, in the shape menu and in the Keyboard Shortcuts card. 22 high, at least 22 wide, 6 in, 6 round, fill/highlight with a 0.5 border/hairline line; the key in Caption (SF Pro 10), ink/secondary-strong. A whole shortcut sits on one cap (⌥⌘]). Gesture: a word for what the mouse does (click, drag), no cap, Caption in ink/tertiary.",
+    "crop": [
+      404,
+      952,
+      96,
+      62
+    ]
+  },
+  {
+    "group": "Menus",
+    "name": "Thread / Tooltip",
+    "node": "4:1493",
+    "size": [
+      95,
+      22
+    ],
+    "swift": [],
+    "variants": {},
+    "properties": [
+      "Text",
+      "Shortcut",
+      "Has shortcut"
+    ],
+    "tokens": [
+      "border/hairline",
+      "ink/on-accent",
+      "ink/tertiary",
+      "surface/tooltip"
+    ],
+    "styles": [
+      "Thread/Label"
+    ],
+    "note": "Not in the app yet: Twine still shows the system’s tooltips (.help()). Drawn for when it has its own: surface/tooltip, 8 round, words in ink/on-accent, shortcut in ink/tertiary.",
+    "crop": [
+      404,
+      1077,
+      119,
+      46
+    ]
+  },
+  {
+    "group": "Rows",
+    "name": "Thread / Sidebar row",
+    "node": "4:1400",
+    "size": [
+      200,
+      32
+    ],
+    "swift": [
+      "sidebarRow",
+      "SheetSidebarRow"
+    ],
+    "variants": {
+      "State": [
+        "Default",
+        "Active",
+        "Hover"
+      ]
+    },
+    "properties": [
+      "Label",
+      "Icon"
+    ],
+    "tokens": [
+      "fill/highlight",
+      "ink/primary",
+      "ink/secondary",
+      "ink/secondary-strong"
+    ],
+    "styles": [
+      "Thread/Label",
+      "Thread/Label Medium"
+    ],
+    "note": "Home sidebar row (HomeView sidebarRow) and Version History / Shortcuts sidebars (SheetSidebarRow). 32 high (Theme.listRow), 8 round, 8 in from the sidebar, icon and words 10 further in, 8 apart. Rest: ink/secondary-strong, Label. Hover: fill/highlight. Active: fill/highlight, ink/primary, Label Medium.",
+    "crop": [
+      404,
+      209,
+      240,
+      152
+    ]
+  },
+  {
+    "group": "Rows",
+    "name": "Thread / Layer row",
+    "node": "4:1418",
+    "size": [
+      200,
+      32
+    ],
+    "swift": [
+      "LayerRow",
+      "LayersPanel"
+    ],
+    "variants": {
+      "State": [
+        "Default",
+        "Selected"
+      ]
+    },
+    "properties": [
+      "Name",
+      "Icon",
+      "Has children"
+    ],
+    "tokens": [
+      "fill/highlight",
+      "ink/primary",
+      "ink/secondary",
+      "ink/secondary-strong",
+      "ink/tertiary"
+    ],
+    "styles": [
+      "Thread/Label",
+      "Thread/Label Medium"
+    ],
+    "note": "Layers panel row (LayersPanel). 32 high, 8 round, 2 in at the start and 4 at the end, parts 4 apart: chevron (13 in a 16 box), the layer’s icon 16, its name, a 5 point dot that it shows. Each level of nesting indents 12. Rest: ink/secondary-strong. Hover and Selected: fill/highlight; selected name ink/primary in Label Medium, icon ink/primary. Eye and lock buttons (24 wide) show on hover.",
+    "crop": [
+      404,
+      402,
+      240,
+      112
+    ]
+  },
+  {
+    "group": "Rows",
+    "name": "Thread / Section heading",
+    "node": "4:1533",
+    "size": [
+      208,
+      32
+    ],
+    "swift": [
+      "SectionHeader",
+      "HeaderRow"
+    ],
+    "variants": {},
+    "properties": [
+      "Title",
+      "Can add",
+      "Folds"
+    ],
+    "tokens": [
+      "ink/primary",
+      "ink/secondary"
+    ],
+    "styles": [
+      "Thread/Label Strong"
+    ],
+    "note": "Section heading (SectionHeader, HeaderRow). 32 high (Theme.button), Label Strong in ink/primary, 12 in from the panel’s side (20 in the layers panel). An add button (24 square, 8 round) or a fold chevron (16, ink/secondary) at the end.",
+    "crop": [
+      404,
+      555,
+      232,
+      56
+    ]
+  },
+  {
+    "group": "Cards and dialogs",
+    "name": "Thread / Project card",
+    "node": "4:1410",
+    "size": [
+      370,
+      264
+    ],
+    "swift": [
+      "projectCard",
+      "ProjectThumbnail"
+    ],
+    "variants": {},
+    "properties": [
+      "Title",
+      "Detail",
+      "Badge",
+      "Badge label"
+    ],
+    "tokens": [
+      "border/hairline",
+      "fill/highlight",
+      "fill/highlight-strong",
+      "ink/primary",
+      "ink/secondary",
+      "ink/secondary-strong",
+      "surface/elevated"
+    ],
+    "styles": [
+      "Thread/Caption",
+      "Thread/Card",
+      "Thread/Label Medium",
+      "Thread/Tag"
+    ],
+    "note": "Project card (HomeView, Theme.homeCard: at least 306 wide). surface/elevated, 12 round, 0.5 border/hairline, Thread/Card shadow. Picture inset 6 in a 16 by 9 box, 8 round, on fill/highlight with a hairline, the whole picture fitted inside. 14 below it, 10 further in: the name in Label Medium with the Prod tag at the right end of its line, then folder and date in Caption, ink/secondary. 16 of foot. Under the pointer fill/highlight lies over the card.",
+    "crop": [
+      402,
+      208,
+      398,
+      292
+    ]
+  },
+  {
+    "group": "Cards and dialogs",
+    "name": "Thread / Pop-up",
+    "node": "4:1601",
+    "size": [
+      232,
+      121
+    ],
+    "swift": [
+      "PopupCard",
+      "CardChrome"
+    ],
+    "variants": {},
+    "properties": [],
+    "tokens": [
+      "border/hairline",
+      "effect/shadow",
+      "fill/highlight",
+      "ink/primary",
+      "ink/secondary",
+      "surface/sunken"
+    ],
+    "styles": [
+      "Thread/Floating",
+      "Thread/Label Strong"
+    ],
+    "note": "Pop-up card (PopupCard, CardChrome): the fill, easing, stroke and text settings cards. 232 wide, 12 round, surface/sunken, 0.5 border/hairline, Thread/Floating. Header 34: the title in Label Strong 12 in, a close Icon button 6 from the right, a hairline under it. Body padded 12, 14 at the foot, parts 10 apart. Replace Content.",
+    "crop": [
+      392,
+      536,
+      280,
+      169
+    ]
+  },
+  {
+    "group": "Cards and dialogs",
+    "name": "Thread / Dialog",
+    "node": "4:1613",
+    "size": [
+      384,
+      122
+    ],
+    "swift": [
+      "Dialog"
+    ],
+    "variants": {},
+    "properties": [],
+    "tokens": [
+      "border/control",
+      "border/hairline",
+      "effect/shadow",
+      "fill/danger",
+      "ink/on-accent",
+      "ink/primary",
+      "ink/secondary",
+      "surface/ground"
+    ],
+    "styles": [
+      "Thread/Dialog",
+      "Thread/Label",
+      "Thread/Label Strong",
+      "Thread/Title"
+    ],
+    "note": "Twine’s own dialog (Dialog.ask, Components/Dialog.swift; no NSAlert anywhere). 384 wide, 16 round, 16 of padding, surface/ground over overlay/dialog-scrim, Thread/Dialog. Title in Title, what follows in Label ink/secondary, buttons at the bottom right 8 apart: a destructive one Danger, the main one Primary, Cancel Outline. Return picks the default, Escape the cancel.",
+    "crop": [
+      384,
+      724,
+      448,
+      171
+    ]
+  },
+  {
+    "group": "Cards and dialogs",
+    "name": "Thread / Comment card",
+    "node": "4:1644",
+    "size": [
+      258,
+      94
+    ],
+    "swift": [
+      "CommentCard"
+    ],
+    "variants": {},
+    "properties": [],
+    "tokens": [
+      "border/hairline",
+      "effect/shadow",
+      "ink/primary",
+      "ink/secondary",
+      "ink/tertiary",
+      "surface/elevated"
+    ],
+    "styles": [
+      "Thread/Body",
+      "Thread/Floating",
+      "Thread/Label",
+      "Thread/Title"
+    ],
+    "note": "A comment’s card (Editor/Comments.swift CommentCard): 258 wide, 12 round, surface/elevated, 0.5 border/hairline, Thread/Floating. Header 34: its title in Title, then resolve, delete and close Icon buttons, 6 from the right. Body padded 12: the words in Body (13, ink/primary), 6 below them how long ago in Label, ink/tertiary.",
+    "crop": [
+      392,
+      909,
+      306,
+      142
+    ]
+  },
+  {
+    "group": "Cards and dialogs",
+    "name": "Thread / Comment pin",
+    "node": "4:1635",
+    "size": [
+      34,
+      25
+    ],
+    "swift": [
+      "CommentMarks"
+    ],
+    "variants": {
+      "State": [
+        "Rest",
+        "Open"
+      ]
+    },
+    "properties": [],
+    "tokens": [
+      "canvas/selection",
+      "comment/pin-border",
+      "comment/pin-dots",
+      "effect/shadow",
+      "surface/elevated"
+    ],
+    "styles": [
+      "Thread/Floating"
+    ],
+    "note": "A comment’s pin on the canvas (Canvas/CanvasComments, the designer’s): 33.75 by 25, round at its top-left and right end, a 3.125 corner at its bottom-left that points at the spot; surface/elevated with a 0.5 comment/pin-border line, three 5.5 dots (comment/pin-dots) 7.8 apart, Thread/Floating. Open: a canvas/selection line. Under the pointer it grows into its Comment card. Brush lines are comment/accent, 4 points at any zoom.",
+    "crop": [
+      404,
+      1070,
+      131.5,
+      73
+    ]
+  },
+  {
+    "group": "Cards and dialogs",
+    "name": "Thread / Prod tag",
+    "node": "4:1563",
+    "size": [
+      32,
+      15
+    ],
+    "swift": [
+      "LatestTag"
+    ],
+    "variants": {},
+    "properties": [],
+    "tokens": [
+      "fill/highlight-strong",
+      "ink/secondary-strong"
+    ],
+    "styles": [
+      "Thread/Tag"
+    ],
+    "note": "The Production tag (LatestTag): “Prod” in Tag (SF Pro Medium 8.5), ink/secondary-strong, on a fill/highlight-strong pill 15 high, 6 in. At the right end of a project card’s name line. In the tab bar a project tagged Production shows a 6 point dot instead (fill/accent on the showing tab, ink/tertiary otherwise).",
+    "crop": [
+      404,
+      1195,
+      56,
+      39
+    ]
+  },
+  {
+    "group": "Timeline and tools",
+    "name": "Thread / Tool bar",
+    "node": "4:1619",
+    "size": [
+      227,
+      41
+    ],
+    "swift": [
+      "ToolBar"
+    ],
+    "variants": {},
+    "properties": [],
+    "tokens": [
+      "border/hairline",
+      "effect/shadow",
+      "fill/highlight",
+      "ink/primary",
+      "ink/secondary",
+      "ink/tertiary",
+      "surface/elevated"
+    ],
+    "styles": [
+      "Thread/Floating"
+    ],
+    "note": "The tool bar (Editor/BottomBar ToolBar), floating over the canvas foot in Design and in Animate: Select, Frame, the last shape with its chevron (16 wide, a 13 chevron in ink/tertiary) that opens the shape menu, Pen, Text, Comment. Tools 32 square, 2 apart, icons 16 in ink/secondary; the tool in hand ink/primary on fill/highlight, 8 round; a highlight glides to the tool under the pointer. 4 of padding, 12 round, surface/elevated, Thread/Floating.",
+    "crop": [
+      392,
+      207,
+      275,
+      89
+    ]
+  },
+  {
+    "group": "Timeline and tools",
+    "name": "Thread / Timeline bar",
+    "node": "4:1653",
+    "size": [
+      160,
+      24
+    ],
+    "swift": [
+      "TimelineTracksView"
+    ],
+    "variants": {
+      "State": [
+        "Default",
+        "Selected"
+      ]
+    },
+    "properties": [],
+    "tokens": [
+      "timeline/bar",
+      "timeline/bar-selected"
+    ],
+    "styles": [],
+    "note": "An action’s bar in the timeline (TimelineTracksView): 24 high in a 34 row, 6 round. Rest: timeline/bar. Selected: timeline/bar-selected, its row timeline/row-selected-faint and its label timeline/row-selected. An instant action is a small square. A scene’s span is timeline/scene with each action’s run in timeline/scene-run.",
+    "crop": [
+      404,
+      334,
+      384,
+      72
+    ]
+  },
+  {
+    "group": "Timeline and tools",
+    "name": "Thread / Track label",
+    "node": "4:1429",
+    "size": [
+      232,
+      34
+    ],
+    "swift": [
+      "TimelineTracksView"
+    ],
+    "variants": {},
+    "properties": [
+      "Layer",
+      "Action",
+      "Folded open"
+    ],
+    "tokens": [
+      "ink/primary",
+      "ink/secondary",
+      "ink/tertiary"
+    ],
+    "styles": [
+      "Thread/Track Action",
+      "Thread/Track Layer"
+    ],
+    "note": "A timeline row’s label (TimelineTracksView). 34 high, the layer’s name in Track Layer (SF Pro Medium 12, ink/primary), a dot, the action in Track Action (12, ink/secondary). Rows are parted by a 0.5 border/hairline across the full width. A row whose action is selected: timeline/row-selected under its label, timeline/row-selected-faint across its track.",
+    "crop": [
+      404,
+      459,
+      256,
+      58
+    ]
+  },
+  {
+    "group": "Timeline and tools",
+    "name": "Thread / Playhead",
+    "node": "4:1656",
+    "size": [
+      28,
+      140
+    ],
+    "swift": [
+      "TimelineRulerView"
+    ],
+    "variants": {},
+    "properties": [],
+    "tokens": [
+      "fill/accent",
+      "ink/accent",
+      "ink/on-accent"
+    ],
+    "styles": [
+      "Thread/Playhead"
+    ],
+    "note": "The playhead (TimelineRulerView): a fill/accent pill with the frame or time in Playhead (SF Pro Semibold 11, tabular), ink/on-accent; its line ink/accent, 1 point, down the tracks. Ruler numbers are Ruler (10, ink/tertiary) with dots between; a comment is a 7 point comment/ruler-dot on the ruler, 10 under the pointer.",
+    "crop": [
+      404,
+      584,
+      52,
+      164
+    ]
+  }
+]
